@@ -1,0 +1,78 @@
+{
+ "label": "v2.5-sepsis-k1",
+ "model": "model/aki-course.bsl",
+ "init": "model/aki-init.bsl",
+ "jobs": 8,
+ "pass": [
+  "--with",
+  "model/sepsis-records.bsl",
+  "--with",
+  "model/sepsis.bsl",
+  "--with",
+  "model/sepsis-init.bsl"
+ ],
+ "at": "2026-11-19T21:50:14.958Z",
+ "sets": {
+  "mimic-s": {
+   "wallMs": 72977,
+   "sumPatientMs": 372232,
+   "patients": 12,
+   "events": 35352,
+   "rejections": 0,
+   "futureViolations": 0,
+   "replayExit": 0,
+   "checkExit": 0,
+   "perPatientMs": {
+    "M20297618": 21341,
+    "M20457729": 15885,
+    "M22413744": 12809,
+    "M22942076": 23415,
+    "M24181354": 71796,
+    "M24294180": 21747,
+    "M24698912": 29272,
+    "M24745425": 26049,
+    "M25085565": 23519,
+    "M27617929": 65454,
+    "M28506150": 47022,
+    "M29176490": 13923
+   }
+  },
+  "train-s": {
+   "wallMs": 171780,
+   "sumPatientMs": 691508,
+   "patients": 8,
+   "events": 32903,
+   "rejections": 0,
+   "futureViolations": 0,
+   "replayExit": 0,
+   "checkExit": 0,
+   "perPatientMs": {
+    "P0016": 133293,
+    "P0022": 143370,
+    "P0091": 74726,
+    "P0141": 30763,
+    "P0154": 170698,
+    "P0202": 40978,
+    "P0229": 31221,
+    "P0246": 66459
+   }
+  },
+  "mimic-long": {
+   "wallMs": 26392,
+   "sumPatientMs": 25826,
+   "patients": 1,
+   "events": 4987,
+   "rejections": 0,
+   "futureViolations": 0,
+   "replayExit": 0,
+   "checkExit": 0,
+   "perPatientMs": {
+    "M23559586": 25826
+   }
+  }
+ },
+ "engine": {
+  "commit": "b36a4751",
+  "builtAt": "2026-11-19T16:59:38.090Z"
+ }
+}

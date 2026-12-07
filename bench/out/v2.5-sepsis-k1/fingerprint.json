@@ -1,0 +1,1119 @@
+{
+ "label": "v2.5-sepsis-k1",
+ "createdAt": "2026-11-19T21:54:48.981Z",
+ "ignore": [],
+ "sets": {
+  "mimic-s": {
+   "engineCommit": "b36a4751",
+   "engineBuiltAt": "2026-11-19T16:59:38.090Z",
+   "modelSha": "513e8d312a64957b",
+   "initSha": "1947e4f3c66464d8",
+   "oracle": false,
+   "stream": "bench/data/mimic-s.jsonl",
+   "patients": {
+    "M20297618": {
+     "final": "54b8d435b924ad0a",
+     "history": "cb683ea7a2a116b3",
+     "keys": 610,
+     "events": 675
+    },
+    "M20457729": {
+     "final": "f322470f5ab9fed2",
+     "history": "10755b8934b6ddfb",
+     "keys": 213,
+     "events": 229
+    },
+    "M22413744": {
+     "final": "35acdf1efc7ab015",
+     "history": "731473dd478ef9f0",
+     "keys": 436,
+     "events": 460
+    },
+    "M22942076": {
+     "final": "6814c30405c175d4",
+     "history": "56075f7f00571740",
+     "keys": 492,
+     "events": 578
+    },
+    "M24181354": {
+     "final": "c4efc9c43a581271",
+     "history": "f35380e26b4f979f",
+     "keys": 2123,
+     "events": 2497
+    },
+    "M24294180": {
+     "final": "c29fc4a153541096",
+     "history": "cc02d223f5193794",
+     "keys": 316,
+     "events": 349
+    },
+    "M24698912": {
+     "final": "7a2b4ff12202f26a",
+     "history": "22def220487b3291",
+     "keys": 712,
+     "events": 809
+    },
+    "M24745425": {
+     "final": "35d705f4ed661fbc",
+     "history": "1434e985f1e28276",
+     "keys": 470,
+     "events": 528
+    },
+    "M25085565": {
+     "final": "862f2f53cb5c7a1d",
+     "history": "271402b964d4edd5",
+     "keys": 543,
+     "events": 602
+    },
+    "M27617929": {
+     "final": "a05958b50f5cb42a",
+     "history": "8b0d35785a3017c9",
+     "keys": 1623,
+     "events": 1927
+    },
+    "M28506150": {
+     "final": "c38c1f1fd07b45b4",
+     "history": "937ec91bdc3d9143",
+     "keys": 1136,
+     "events": 1232
+    },
+    "M29176490": {
+     "final": "bc4f638d4f1c74f6",
+     "history": "8badf85fd641802c",
+     "keys": 171,
+     "events": 182
+    }
+   },
+   "properties": {
+    "Delete": {
+     "final": "efb429630c85dc2f",
+     "history": "4f072d4705e3666a",
+     "keys": 33
+    },
+    "Individual": {
+     "final": "363fbf40dcfc7941",
+     "history": "f58b3e0afd3a80b8",
+     "keys": 43
+    },
+    "absRiseMet": {
+     "final": "8353df34f7376e28",
+     "history": "8353df34f7376e28",
+     "keys": 132
+    },
+    "admittedAt": {
+     "final": "c408d05039ea9adb",
+     "history": "c408d05039ea9adb",
+     "keys": 12
+    },
+    "assessment": {
+     "final": "c985926460e01dbe",
+     "history": "c985926460e01dbe",
+     "keys": 157
+    },
+    "availableAt": {
+     "final": "5f161f86e9954a65",
+     "history": "5f161f86e9954a65",
+     "keys": 719
+    },
+    "baseline": {
+     "final": "b2950225a8f802de",
+     "history": "b2950225a8f802de",
+     "keys": 137
+    },
+    "baselineImputed": {
+     "final": "7aad3c36d5b60197",
+     "history": "7aad3c36d5b60197",
+     "keys": 2
+    },
+    "baselineMin7d": {
+     "final": "b0447e2072205ef9",
+     "history": "b0447e2072205ef9",
+     "keys": 137
+    },
+    "baselineObservation": {
+     "final": "dc6dc1e73a5ff159",
+     "history": "dc6dc1e73a5ff159",
+     "keys": 137
+    },
+    "baselinePreAdmission": {
+     "final": "06b8705b9f600a0e",
+     "history": "f2f3feea7df49871",
+     "keys": 6
+    },
+    "basis": {
+     "final": "7bb71904f1cd6fc7",
+     "history": "a9f755dac5a96ca7",
+     "keys": 18
+    },
+    "caseBaseline": {
+     "final": "4e92e94c894eb9e6",
+     "history": "4e92e94c894eb9e6",
+     "keys": 10
+    },
+    "caseBaselineObservation": {
+     "final": "8865f64e1accc1cb",
+     "history": "8865f64e1accc1cb",
+     "keys": 10
+    },
+    "caseLabel": {
+     "final": "fe75b046638e3d06",
+     "history": "fe75b046638e3d06",
+     "keys": 12
+    },
+    "creatinineEvidence": {
+     "final": "1ad028243587960c",
+     "history": "935c15a703985d40",
+     "keys": 10
+    },
+    "dischargedAt": {
+     "final": "c9c1079847f1028c",
+     "history": "c9c1079847f1028c",
+     "keys": 12
+    },
+    "drug": {
+     "final": "edf2c77376298461",
+     "history": "edf2c77376298461",
+     "keys": 46
+    },
+    "endedAt": {
+     "final": "8426e13e90088610",
+     "history": "8426e13e90088610",
+     "keys": 47
+    },
+    "episodeStatus": {
+     "final": "4771993a7e6d2d95",
+     "history": "3aeaf198d7f92629",
+     "keys": 12
+    },
+    "lastAbnormalAt": {
+     "final": "c88d129805a5ce7a",
+     "history": "3d637c36a461914d",
+     "keys": 12
+    },
+    "lastScrAt": {
+     "final": "12ad911080c23c83",
+     "history": "7018961ed898ae19",
+     "keys": 10
+    },
+    "lowerLimit": {
+     "final": "0d0bf125e34a2caf",
+     "history": "0d0bf125e34a2caf",
+     "keys": 12
+    },
+    "method": {
+     "final": "1c06bfb207879362",
+     "history": "1c06bfb207879362",
+     "keys": 139
+    },
+    "missing": {
+     "final": "07e769ae5bc03ec9",
+     "history": "99a3396f6b905812",
+     "keys": 73
+    },
+    "n48h": {
+     "final": "725194b1457d5ee4",
+     "history": "725194b1457d5ee4",
+     "keys": 157
+    },
+    "n7d": {
+     "final": "d50e5dcb7d94b7e9",
+     "history": "d50e5dcb7d94b7e9",
+     "keys": 157
+    },
+    "nephrotoxicActive": {
+     "final": "d07032dd46d696b1",
+     "history": "f447ebc9d4003619",
+     "keys": 9
+    },
+    "observedAt": {
+     "final": "2f8acd4e1af236f5",
+     "history": "2f8acd4e1af236f5",
+     "keys": 672
+    },
+    "onsetAt": {
+     "final": "60da318e22c5876c",
+     "history": "60da318e22c5876c",
+     "keys": 12
+    },
+    "onsetBoundObservation": {
+     "final": "efa725688669463b",
+     "history": "2c156540de007d7b",
+     "keys": 10
+    },
+    "onsetIntervention": {
+     "final": "d8e26e7241c14f58",
+     "history": "d8e26e7241c14f58",
+     "keys": 1
+    },
+    "onsetNotBefore": {
+     "final": "648f5694f9b94a69",
+     "history": "23fd5959b3c473e7",
+     "keys": 10
+    },
+    "onsetObservation": {
+     "final": "55b82464e8c1d7cf",
+     "history": "55b82464e8c1d7cf",
+     "keys": 12
+    },
+    "onsetScrObservation": {
+     "final": "45f961a60bdb3160",
+     "history": "45f961a60bdb3160",
+     "keys": 10
+    },
+    "onsetUoObservation": {
+     "final": "cf8c8990c8bb343d",
+     "history": "cf8c8990c8bb343d",
+     "keys": 6
+    },
+    "openCase": {
+     "final": "b907280d7908b145",
+     "history": "b907280d7908b145",
+     "keys": 12
+    },
+    "patient": {
+     "final": "43b7a118a38ef3b7",
+     "history": "43b7a118a38ef3b7",
+     "keys": 731
+    },
+    "priorMin48h": {
+     "final": "1cf7429a9c017f93",
+     "history": "1cf7429a9c017f93",
+     "keys": 132
+    },
+    "priorMinObservation": {
+     "final": "989a4ed8b7aecc70",
+     "history": "989a4ed8b7aecc70",
+     "keys": 132
+    },
+    "ratio": {
+     "final": "6b21055b1a710a9e",
+     "history": "6b21055b1a710a9e",
+     "keys": 137
+    },
+    "recMeasureWeight": {
+     "final": "68ae13a308fe3899",
+     "history": "68ae13a308fe3899",
+     "keys": 12
+    },
+    "recRRTEvaluation": {
+     "final": "a12da5b417c61dee",
+     "history": "fce8696a0c1bf913",
+     "keys": 12
+    },
+    "recRepeatScr": {
+     "final": "7ac9712366d87fd3",
+     "history": "75af5d5b07bb71a7",
+     "keys": 10
+    },
+    "recReviewNephrotoxics": {
+     "final": "cfd74697b9d42579",
+     "history": "960c6cd0cbfd804c",
+     "keys": 12
+    },
+    "recognitionDelay": {
+     "final": "b6d4f28a84b099ff",
+     "history": "fb34af49515a8c59",
+     "keys": 18
+    },
+    "recognizedAt": {
+     "final": "0a8142f0a566fd45",
+     "history": "722eb63968ce0b76",
+     "keys": 18
+    },
+    "recoveryFrom": {
+     "final": "80acca0e6807e686",
+     "history": "d062e2fa2e9492d4",
+     "keys": 8
+    },
+    "resolvedAt": {
+     "final": "fc22a6a2b12b3f36",
+     "history": "fc22a6a2b12b3f36",
+     "keys": 8
+    },
+    "rise48h": {
+     "final": "b592c1d97f534e4a",
+     "history": "b592c1d97f534e4a",
+     "keys": 132
+    },
+    "rrtEvidence": {
+     "final": "9c016a0086e93373",
+     "history": "9c016a0086e93373",
+     "keys": 1
+    },
+    "setting": {
+     "final": "536dc77e3d0032af",
+     "history": "536dc77e3d0032af",
+     "keys": 157
+    },
+    "sourceRef": {
+     "final": "3c5bc1d77f23010a",
+     "history": "3c5bc1d77f23010a",
+     "keys": 719
+    },
+    "stage": {
+     "final": "d04c993e1ccefe0f",
+     "history": "eb8e6093ea6dce94",
+     "keys": 12
+    },
+    "stageObservedAt": {
+     "final": "3c86ac2205749195",
+     "history": "b003e90efb5ab4dc",
+     "keys": 18
+    },
+    "stageScr": {
+     "final": "76902a31c4319dc7",
+     "history": "76902a31c4319dc7",
+     "keys": 137
+    },
+    "stageUo": {
+     "final": "e589ea1a08ea4d44",
+     "history": "e589ea1a08ea4d44",
+     "keys": 395
+    },
+    "startedAt": {
+     "final": "97e97fb3269920d3",
+     "history": "97e97fb3269920d3",
+     "keys": 47
+    },
+    "uo12h": {
+     "final": "14439e34150e2d9a",
+     "history": "ba05f55a5cc61cdb",
+     "keys": 341
+    },
+    "uo24h": {
+     "final": "9ad413da2c941ba8",
+     "history": "9ad413da2c941ba8",
+     "keys": 251
+    },
+    "uo6h": {
+     "final": "e0eb82cd47f710dd",
+     "history": "aa201a09d6450f2a",
+     "keys": 395
+    },
+    "uoEvidence": {
+     "final": "b6dfd58a585d1b65",
+     "history": "97c2a2c2ef7a0953",
+     "keys": 6
+    },
+    "uoFrozen": {
+     "final": "e5ed476a6eeda608",
+     "history": "e5ed476a6eeda608",
+     "keys": 442
+    },
+    "value": {
+     "final": "6861aaf3e2ada512",
+     "history": "6861aaf3e2ada512",
+     "keys": 672
+    },
+    "weightKg": {
+     "final": "d5d149e1e9800b29",
+     "history": "1c41ea26d737f1f6",
+     "keys": 442
+    },
+    "weightObservation": {
+     "final": "303dadf549579b1e",
+     "history": "a48f9912dbee1a51",
+     "keys": 442
+    }
+   }
+  },
+  "train-s": {
+   "engineCommit": "b36a4751",
+   "engineBuiltAt": "2026-11-19T16:59:38.090Z",
+   "modelSha": "513e8d312a64957b",
+   "initSha": "1947e4f3c66464d8",
+   "oracle": false,
+   "stream": "bench/data/train-s.jsonl",
+   "patients": {
+    "P0016": {
+     "final": "696677f03f156422",
+     "history": "79f7b7dd0e7e82b6",
+     "keys": 2658,
+     "events": 2997
+    },
+    "P0022": {
+     "final": "6fcf7a9d7b3da8a7",
+     "history": "962f92bd3a0e35e7",
+     "keys": 2783,
+     "events": 3265
+    },
+    "P0091": {
+     "final": "0cecf5c2533d7915",
+     "history": "87d5e728d31a8bf8",
+     "keys": 1521,
+     "events": 1672
+    },
+    "P0141": {
+     "final": "80c0cf6bebe6f592",
+     "history": "1084117c05702fe9",
+     "keys": 277,
+     "events": 312
+    },
+    "P0154": {
+     "final": "340e7f9144b83332",
+     "history": "b6b7549db97e6770",
+     "keys": 3566,
+     "events": 4226
+    },
+    "P0202": {
+     "final": "3e1700257b2804fe",
+     "history": "b2c8bc74825af3e5",
+     "keys": 427,
+     "events": 467
+    },
+    "P0229": {
+     "final": "61aeda3b9a73195d",
+     "history": "46becfa73012dd11",
+     "keys": 275,
+     "events": 290
+    },
+    "P0246": {
+     "final": "7a77a9ea4e4dda48",
+     "history": "53634acbffee6c50",
+     "keys": 1304,
+     "events": 1481
+    }
+   },
+   "properties": {
+    "Delete": {
+     "final": "636d8c4f78d5fd85",
+     "history": "550fe8eee3099926",
+     "keys": 20
+    },
+    "Individual": {
+     "final": "58c7cd21b8c47082",
+     "history": "f8c4a69de90ce879",
+     "keys": 27
+    },
+    "absRiseMet": {
+     "final": "23cd8c8794123f54",
+     "history": "23cd8c8794123f54",
+     "keys": 187
+    },
+    "admittedAt": {
+     "final": "763d41fe808b8637",
+     "history": "763d41fe808b8637",
+     "keys": 8
+    },
+    "assessment": {
+     "final": "38cdf793553d28a1",
+     "history": "744d36c72de00313",
+     "keys": 209
+    },
+    "availableAt": {
+     "final": "1488123d73e0de12",
+     "history": "1488123d73e0de12",
+     "keys": 1085
+    },
+    "baseline": {
+     "final": "de3f7336016ffd7a",
+     "history": "de3f7336016ffd7a",
+     "keys": 188
+    },
+    "baselineImputed": {
+     "final": "9b0072c85214ddce",
+     "history": "9b0072c85214ddce",
+     "keys": 8
+    },
+    "baselineMin7d": {
+     "final": "1f0e3b658b937dea",
+     "history": "1f0e3b658b937dea",
+     "keys": 188
+    },
+    "baselineObservation": {
+     "final": "621e35b1bc2f17a4",
+     "history": "621e35b1bc2f17a4",
+     "keys": 188
+    },
+    "baselinePreAdmission": {
+     "final": "12d84d1e80663720",
+     "history": "df806611a146ceed",
+     "keys": 5
+    },
+    "basis": {
+     "final": "ec71baaa668be468",
+     "history": "6bf1ed67ef3d9164",
+     "keys": 16
+    },
+    "caseBaseline": {
+     "final": "f86e50ecaabf3379",
+     "history": "f86e50ecaabf3379",
+     "keys": 8
+    },
+    "caseBaselineObservation": {
+     "final": "4e151fb860bfc0dd",
+     "history": "4e151fb860bfc0dd",
+     "keys": 8
+    },
+    "caseLabel": {
+     "final": "96333c1715a89b6f",
+     "history": "96333c1715a89b6f",
+     "keys": 9
+    },
+    "creatinineEvidence": {
+     "final": "9d829300c862bd27",
+     "history": "263f009b54f10b75",
+     "keys": 9
+    },
+    "dischargedAt": {
+     "final": "7d1102534e66a31a",
+     "history": "7d1102534e66a31a",
+     "keys": 8
+    },
+    "drug": {
+     "final": "80e911e23e05c29b",
+     "history": "80e911e23e05c29b",
+     "keys": 3
+    },
+    "endedAt": {
+     "final": "13a380825739c337",
+     "history": "13a380825739c337",
+     "keys": 10
+    },
+    "episodeStatus": {
+     "final": "f31448e2783887bf",
+     "history": "21df857ac2013dc0",
+     "keys": 9
+    },
+    "lastAbnormalAt": {
+     "final": "b838f91ef0e36448",
+     "history": "422390edfd54f415",
+     "keys": 9
+    },
+    "lastScrAt": {
+     "final": "8d94906459a5c379",
+     "history": "2f9ce566186834d9",
+     "keys": 9
+    },
+    "lowerLimit": {
+     "final": "e1104c602e563f15",
+     "history": "e1104c602e563f15",
+     "keys": 9
+    },
+    "method": {
+     "final": "5ff3a9684ce919d1",
+     "history": "5ff3a9684ce919d1",
+     "keys": 196
+    },
+    "missing": {
+     "final": "97917ee218d37d57",
+     "history": "5f95f4ff1c541ee3",
+     "keys": 375
+    },
+    "n48h": {
+     "final": "6a20097b287f01ea",
+     "history": "e7d6dc2783abefb6",
+     "keys": 209
+    },
+    "n7d": {
+     "final": "ab849a70515abb20",
+     "history": "f0b75bc76b9d664b",
+     "keys": 209
+    },
+    "nephrotoxicActive": {
+     "final": "bff4d36b1706fd24",
+     "history": "72fc43cfd348e9f1",
+     "keys": 2
+    },
+    "observedAt": {
+     "final": "5af9a94448d8bb48",
+     "history": "5af9a94448d8bb48",
+     "keys": 1075
+    },
+    "onsetAt": {
+     "final": "8a251b3956326cd8",
+     "history": "7c46617c8a59273e",
+     "keys": 9
+    },
+    "onsetBoundObservation": {
+     "final": "1cc61ed45c2ba05a",
+     "history": "924a529090808b9d",
+     "keys": 9
+    },
+    "onsetIntervention": {
+     "final": "7e6fc97abf5e97db",
+     "history": "7e6fc97abf5e97db",
+     "keys": 2
+    },
+    "onsetNotBefore": {
+     "final": "04e743bbddaf78e6",
+     "history": "e360688353e816f9",
+     "keys": 9
+    },
+    "onsetObservation": {
+     "final": "f84c3825093c07f7",
+     "history": "2f97e31201cc73f1",
+     "keys": 9
+    },
+    "onsetScrObservation": {
+     "final": "08be9573fa2210a9",
+     "history": "4d0faabf4c1716a5",
+     "keys": 8
+    },
+    "onsetUoObservation": {
+     "final": "3ff208f8ca47f69b",
+     "history": "3ff208f8ca47f69b",
+     "keys": 6
+    },
+    "openCase": {
+     "final": "d915be4a017e456c",
+     "history": "d915be4a017e456c",
+     "keys": 9
+    },
+    "patient": {
+     "final": "f64135c950944e3e",
+     "history": "f64135c950944e3e",
+     "keys": 1094
+    },
+    "priorMin48h": {
+     "final": "a8f726d053ab0654",
+     "history": "d1a82866191bb53b",
+     "keys": 187
+    },
+    "priorMinObservation": {
+     "final": "a2f936130bd9fda4",
+     "history": "e4e56f189cef3df5",
+     "keys": 187
+    },
+    "ratio": {
+     "final": "7f419cba36de0d37",
+     "history": "7f419cba36de0d37",
+     "keys": 188
+    },
+    "recMeasureWeight": {
+     "final": "20431119aa2586e3",
+     "history": "20431119aa2586e3",
+     "keys": 9
+    },
+    "recRRTEvaluation": {
+     "final": "b6abc72832ae7c0a",
+     "history": "1e3ec290be4e12e6",
+     "keys": 9
+    },
+    "recRepeatScr": {
+     "final": "3af4a1e3d5a48544",
+     "history": "667219f360d1caac",
+     "keys": 9
+    },
+    "recReviewNephrotoxics": {
+     "final": "fa4bd72d87545cab",
+     "history": "0b6afd7cbb60911d",
+     "keys": 9
+    },
+    "recognitionDelay": {
+     "final": "7bb39e14d406544e",
+     "history": "1dac361b11f77654",
+     "keys": 16
+    },
+    "recognizedAt": {
+     "final": "fab6790022762190",
+     "history": "69d6f796e363b94a",
+     "keys": 16
+    },
+    "recoveryFrom": {
+     "final": "9272b52c17dd6d09",
+     "history": "a7fa76438d39f302",
+     "keys": 8
+    },
+    "resolvedAt": {
+     "final": "2644d65f002f5d62",
+     "history": "2644d65f002f5d62",
+     "keys": 7
+    },
+    "rise48h": {
+     "final": "149623eef2fb70bf",
+     "history": "7e240ee60bd68af7",
+     "keys": 187
+    },
+    "rrtEvidence": {
+     "final": "0f6be3aa1610fbf5",
+     "history": "ea1bbcef5cb05231",
+     "keys": 2
+    },
+    "setting": {
+     "final": "35571c25280de625",
+     "history": "35571c25280de625",
+     "keys": 209
+    },
+    "sourceRef": {
+     "final": "be9fcb574c79a15d",
+     "history": "be9fcb574c79a15d",
+     "keys": 1085
+    },
+    "stage": {
+     "final": "1832f7eaf7f2d848",
+     "history": "86cfcc6703b63376",
+     "keys": 9
+    },
+    "stageObservedAt": {
+     "final": "d099f429bc50190a",
+     "history": "b692cf196577d839",
+     "keys": 16
+    },
+    "stageScr": {
+     "final": "72699df12fae01f2",
+     "history": "72699df12fae01f2",
+     "keys": 188
+    },
+    "stageUo": {
+     "final": "bbcde6b7e1f43607",
+     "history": "bbcde6b7e1f43607",
+     "keys": 503
+    },
+    "startedAt": {
+     "final": "1f2bd0da79a2fc87",
+     "history": "1f2bd0da79a2fc87",
+     "keys": 10
+    },
+    "uo12h": {
+     "final": "aa1ffbed0efb6d4d",
+     "history": "aa1ffbed0efb6d4d",
+     "keys": 283
+    },
+    "uo24h": {
+     "final": "69c00f9d1753327f",
+     "history": "69c00f9d1753327f",
+     "keys": 84
+    },
+    "uo6h": {
+     "final": "91eea3a07a4c65cf",
+     "history": "91eea3a07a4c65cf",
+     "keys": 503
+    },
+    "uoEvidence": {
+     "final": "787f6d269af468d1",
+     "history": "28b67d206d7d9374",
+     "keys": 6
+    },
+    "uoFrozen": {
+     "final": "af5ccc1fbf90f342",
+     "history": "af5ccc1fbf90f342",
+     "keys": 855
+    },
+    "value": {
+     "final": "ad7fec92ec0cdcb0",
+     "history": "ad7fec92ec0cdcb0",
+     "keys": 1075
+    },
+    "weightKg": {
+     "final": "e2eedae7a1cfa015",
+     "history": "e2eedae7a1cfa015",
+     "keys": 855
+    },
+    "weightObservation": {
+     "final": "2cffda8c7bdf9234",
+     "history": "2cffda8c7bdf9234",
+     "keys": 855
+    }
+   }
+  },
+  "mimic-long": {
+   "engineCommit": "b36a4751",
+   "engineBuiltAt": "2026-11-19T16:59:38.090Z",
+   "modelSha": "513e8d312a64957b",
+   "initSha": "1947e4f3c66464d8",
+   "oracle": false,
+   "stream": "bench/data/mimic-long.jsonl",
+   "patients": {
+    "M23559586": {
+     "final": "3a3a5e08484cba17",
+     "history": "f4e6ba35f84731da",
+     "keys": 2322,
+     "events": 2651
+    }
+   },
+   "properties": {
+    "Delete": {
+     "final": "6f63e44266549e37",
+     "history": "eaea7476bd55bb0d",
+     "keys": 4
+    },
+    "Individual": {
+     "final": "b98ba10b314277b7",
+     "history": "fe6f445ad0ed5dd4",
+     "keys": 4
+    },
+    "absRiseMet": {
+     "final": "b7c996d2f36d4e59",
+     "history": "b7c996d2f36d4e59",
+     "keys": 71
+    },
+    "admittedAt": {
+     "final": "6ab3d1ea891d2222",
+     "history": "6ab3d1ea891d2222",
+     "keys": 1
+    },
+    "assessment": {
+     "final": "b286865b13ebcc2f",
+     "history": "b286865b13ebcc2f",
+     "keys": 80
+    },
+    "availableAt": {
+     "final": "dbd052e10c4e49f6",
+     "history": "dbd052e10c4e49f6",
+     "keys": 156
+    },
+    "baseline": {
+     "final": "5b46e9c5c61fb737",
+     "history": "5b46e9c5c61fb737",
+     "keys": 74
+    },
+    "baselineMin7d": {
+     "final": "0aee23a03246ed07",
+     "history": "0aee23a03246ed07",
+     "keys": 74
+    },
+    "baselineObservation": {
+     "final": "157a9baa7efdc0e6",
+     "history": "157a9baa7efdc0e6",
+     "keys": 74
+    },
+    "baselinePreAdmission": {
+     "final": "f0ab01e800f0a4fd",
+     "history": "1cff53d50f78ce03",
+     "keys": 1
+    },
+    "basis": {
+     "final": "7635629dfe528920",
+     "history": "03d7de87a4e6b930",
+     "keys": 3
+    },
+    "caseLabel": {
+     "final": "64447826f25becff",
+     "history": "64447826f25becff",
+     "keys": 1
+    },
+    "creatinineEvidence": {
+     "final": "01484f29f5e0c03b",
+     "history": "c914bfe9b1717d21",
+     "keys": 1
+    },
+    "dischargedAt": {
+     "final": "0b2d2eda10a1b631",
+     "history": "0b2d2eda10a1b631",
+     "keys": 1
+    },
+    "drug": {
+     "final": "8f90616917d6f9e5",
+     "history": "8f90616917d6f9e5",
+     "keys": 5
+    },
+    "endedAt": {
+     "final": "dfe893c543fbff3e",
+     "history": "dfe893c543fbff3e",
+     "keys": 5
+    },
+    "episodeStatus": {
+     "final": "e74d1ec053ff6430",
+     "history": "e74d1ec053ff6430",
+     "keys": 1
+    },
+    "lastAbnormalAt": {
+     "final": "5ff6bb3fc33508ec",
+     "history": "e45f92ce7071c86d",
+     "keys": 1
+    },
+    "lastScrAt": {
+     "final": "5730959b8133ecea",
+     "history": "217f05893f011fe9",
+     "keys": 1
+    },
+    "lowerLimit": {
+     "final": "50f9f0f15dab39aa",
+     "history": "50f9f0f15dab39aa",
+     "keys": 1
+    },
+    "method": {
+     "final": "5782c5ed927959e0",
+     "history": "5782c5ed927959e0",
+     "keys": 74
+    },
+    "missing": {
+     "final": "4f93cb37de36dc27",
+     "history": "ef492dd59b022dcc",
+     "keys": 14
+    },
+    "n48h": {
+     "final": "60eed5e7acdfd335",
+     "history": "60eed5e7acdfd335",
+     "keys": 80
+    },
+    "n7d": {
+     "final": "053e9eef6d823fcf",
+     "history": "053e9eef6d823fcf",
+     "keys": 80
+    },
+    "nephrotoxicActive": {
+     "final": "111a9b433ecfabed",
+     "history": "4ec191dce629d2cf",
+     "keys": 1
+    },
+    "observedAt": {
+     "final": "bc1467d0aa53dac0",
+     "history": "bc1467d0aa53dac0",
+     "keys": 151
+    },
+    "onsetAt": {
+     "final": "eb1d81df86810cbe",
+     "history": "eb1d81df86810cbe",
+     "keys": 1
+    },
+    "onsetBoundObservation": {
+     "final": "e6b74528496d8e19",
+     "history": "e6b74528496d8e19",
+     "keys": 1
+    },
+    "onsetNotBefore": {
+     "final": "dc7ef9696b77ab54",
+     "history": "dc7ef9696b77ab54",
+     "keys": 1
+    },
+    "onsetObservation": {
+     "final": "e0720402d9b7daf1",
+     "history": "e0720402d9b7daf1",
+     "keys": 1
+    },
+    "onsetUoObservation": {
+     "final": "2426b9587fb028b2",
+     "history": "2426b9587fb028b2",
+     "keys": 1
+    },
+    "openCase": {
+     "final": "62e228960be3e5e5",
+     "history": "62e228960be3e5e5",
+     "keys": 1
+    },
+    "patient": {
+     "final": "73ede29f25270a47",
+     "history": "73ede29f25270a47",
+     "keys": 157
+    },
+    "priorMin48h": {
+     "final": "56808f1c7582f5ce",
+     "history": "56808f1c7582f5ce",
+     "keys": 71
+    },
+    "priorMinObservation": {
+     "final": "8f0197855f729a41",
+     "history": "8f0197855f729a41",
+     "keys": 71
+    },
+    "ratio": {
+     "final": "ccaf17943773a233",
+     "history": "ccaf17943773a233",
+     "keys": 74
+    },
+    "recMeasureWeight": {
+     "final": "bd60f773af191cdf",
+     "history": "bd60f773af191cdf",
+     "keys": 1
+    },
+    "recRRTEvaluation": {
+     "final": "3ea95d6ad797b782",
+     "history": "89121f03ace2b665",
+     "keys": 1
+    },
+    "recRepeatScr": {
+     "final": "f7421c7199d61c15",
+     "history": "ffb673f0385f85d8",
+     "keys": 1
+    },
+    "recReviewNephrotoxics": {
+     "final": "7369c1bdb0d400e6",
+     "history": "eafb42c1b559564f",
+     "keys": 1
+    },
+    "recognitionDelay": {
+     "final": "2a9ad7d20841819e",
+     "history": "e3fdb19ad4b2c0f7",
+     "keys": 3
+    },
+    "recognizedAt": {
+     "final": "8b4e25387e3bec4e",
+     "history": "377ede31e154bac1",
+     "keys": 3
+    },
+    "rise48h": {
+     "final": "c701d3fbae39c23a",
+     "history": "c701d3fbae39c23a",
+     "keys": 71
+    },
+    "setting": {
+     "final": "31134a2e480ba5f8",
+     "history": "31134a2e480ba5f8",
+     "keys": 80
+    },
+    "sourceRef": {
+     "final": "9fc725fc80cf1ebe",
+     "history": "9fc725fc80cf1ebe",
+     "keys": 156
+    },
+    "stage": {
+     "final": "741a1e43939fbb4c",
+     "history": "f91f1fa91bb1a590",
+     "keys": 1
+    },
+    "stageObservedAt": {
+     "final": "e1712c283e32317d",
+     "history": "853104d6eb3f7c5a",
+     "keys": 3
+    },
+    "stageScr": {
+     "final": "ae61033d9783a036",
+     "history": "ae61033d9783a036",
+     "keys": 74
+    },
+    "stageUo": {
+     "final": "9f0dc6dd4d0a236a",
+     "history": "282429d4e4a13e1e",
+     "keys": 63
+    },
+    "startedAt": {
+     "final": "9641d81301ce51cc",
+     "history": "9641d81301ce51cc",
+     "keys": 5
+    },
+    "uo12h": {
+     "final": "ad2e8f9cd634e056",
+     "history": "31108522a8313ca7",
+     "keys": 57
+    },
+    "uo24h": {
+     "final": "6ac159e906ca4a2b",
+     "history": "324ae98d4d235804",
+     "keys": 45
+    },
+    "uo6h": {
+     "final": "8b966cf0b1057dff",
+     "history": "1e2d9732e7008e96",
+     "keys": 63
+    },
+    "uoEvidence": {
+     "final": "4dde1527c97be2ff",
+     "history": "f4a343ea58502aa7",
+     "keys": 1
+    },
+    "uoFrozen": {
+     "final": "1cd591a365023cbb",
+     "history": "1cd591a365023cbb",
+     "keys": 68
+    },
+    "value": {
+     "final": "98762aaf7b707e75",
+     "history": "98762aaf7b707e75",
+     "keys": 151
+    },
+    "weightKg": {
+     "final": "1f19dfaa7d299f10",
+     "history": "2291a16114a51199",
+     "keys": 68
+    },
+    "weightObservation": {
+     "final": "ddfd80daeccc6a1d",
+     "history": "870573165ac0eb01",
+     "keys": 68
+    }
+   }
+  }
+ }
+}

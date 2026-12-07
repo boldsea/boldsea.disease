@@ -1,0 +1,3091 @@
+{
+ "label": "eval v2.7 (М1, М3), движок b36a4751: train, train-oracle",
+ "createdAt": "2026-11-21T17:08:58.006Z",
+ "ignore": [],
+ "sets": {
+  "train": {
+   "engineCommit": "b36a4751",
+   "engineBuiltAt": "2026-11-19T16:59:38.090Z",
+   "modelSha": "082d3c47e2458d1a",
+   "initSha": "1947e4f3c66464d8",
+   "oracle": false,
+   "stream": "../../../generator/out/stream_train.jsonl",
+   "patients": {
+    "P0001": {
+     "final": "47a302caae8e9b57",
+     "history": "e478cc5a28e7c961",
+     "keys": 997,
+     "events": 1175
+    },
+    "P0003": {
+     "final": "84576584f6366262",
+     "history": "e3f57975714833b3",
+     "keys": 571,
+     "events": 629
+    },
+    "P0004": {
+     "final": "88393159d825484e",
+     "history": "70eca02f37d4fe5c",
+     "keys": 1576,
+     "events": 1716
+    },
+    "P0007": {
+     "final": "670fe2ec4ca8bf15",
+     "history": "ee3a122ce810f1bd",
+     "keys": 204,
+     "events": 216
+    },
+    "P0008": {
+     "final": "ddb93d618ebb2a2f",
+     "history": "06d2fada4b19d8da",
+     "keys": 295,
+     "events": 323
+    },
+    "P0009": {
+     "final": "10cad4f2454523fa",
+     "history": "21f6191f9cdce31e",
+     "keys": 375,
+     "events": 413
+    },
+    "P0012": {
+     "final": "cd816949a1e685ea",
+     "history": "05e151a76ac18a18",
+     "keys": 154,
+     "events": 169
+    },
+    "P0016": {
+     "final": "696677f03f156422",
+     "history": "79f7b7dd0e7e82b6",
+     "keys": 2658,
+     "events": 2997
+    },
+    "P0021": {
+     "final": "268dee0291c08c3d",
+     "history": "71f417e4ab354e54",
+     "keys": 128,
+     "events": 136
+    },
+    "P0022": {
+     "final": "6fcf7a9d7b3da8a7",
+     "history": "962f92bd3a0e35e7",
+     "keys": 2783,
+     "events": 3265
+    },
+    "P0023": {
+     "final": "e4ac94e4f81ae24c",
+     "history": "fc1d5ead7c2f7271",
+     "keys": 1404,
+     "events": 1533
+    },
+    "P0028": {
+     "final": "e7dbe1db70c2d1ef",
+     "history": "88496674ad538c30",
+     "keys": 1404,
+     "events": 1525
+    },
+    "P0029": {
+     "final": "bdd805ee50a36a7c",
+     "history": "671a3a1c473b2f23",
+     "keys": 211,
+     "events": 223
+    },
+    "P0031": {
+     "final": "081dd86f8cfe1347",
+     "history": "0992bdb4c818d6c3",
+     "keys": 3006,
+     "events": 3301
+    },
+    "P0032": {
+     "final": "b05c14ffb73432f0",
+     "history": "52b853cb33998b94",
+     "keys": 234,
+     "events": 253
+    },
+    "P0034": {
+     "final": "04111c7842270adc",
+     "history": "e1b451f519d5ebdd",
+     "keys": 1697,
+     "events": 1937
+    },
+    "P0036": {
+     "final": "61fdcac10fd16617",
+     "history": "8d30504040bb9139",
+     "keys": 181,
+     "events": 201
+    },
+    "P0037": {
+     "final": "79949c7ef9da472d",
+     "history": "dcc772fd17912d6b",
+     "keys": 3477,
+     "events": 4144
+    },
+    "P0038": {
+     "final": "d2666842646dee9e",
+     "history": "ac00119b1344063c",
+     "keys": 329,
+     "events": 354
+    },
+    "P0040": {
+     "final": "5a8a36fa481dc8ce",
+     "history": "1320d9f145e4a798",
+     "keys": 135,
+     "events": 143
+    },
+    "P0044": {
+     "final": "86e1d16df63a7b7a",
+     "history": "07f0079e157306bc",
+     "keys": 937,
+     "events": 1046
+    },
+    "P0045": {
+     "final": "bdd274d4e63ddd59",
+     "history": "5c8318366ddfd8fe",
+     "keys": 149,
+     "events": 157
+    },
+    "P0047": {
+     "final": "82a9c8ff712a6915",
+     "history": "4322703c14057635",
+     "keys": 5393,
+     "events": 6270
+    },
+    "P0049": {
+     "final": "76279d0228261c15",
+     "history": "bfe23709ba0775c4",
+     "keys": 1410,
+     "events": 1536
+    },
+    "P0050": {
+     "final": "b25df179b6f2d24e",
+     "history": "9c6655b79748279c",
+     "keys": 151,
+     "events": 162
+    },
+    "P0056": {
+     "final": "e1c403cf039763a7",
+     "history": "f07d268cef188e64",
+     "keys": 2844,
+     "events": 3386
+    },
+    "P0058": {
+     "final": "fff4e7076bbdeec4",
+     "history": "e7111ed915fd5552",
+     "keys": 242,
+     "events": 279
+    },
+    "P0061": {
+     "final": "3eed0f351bb91be5",
+     "history": "493c870f0ad53d30",
+     "keys": 924,
+     "events": 1037
+    },
+    "P0063": {
+     "final": "61dfb5f1f3fd281a",
+     "history": "cdfe77fcacfb3088",
+     "keys": 199,
+     "events": 215
+    },
+    "P0069": {
+     "final": "0229ec1539281790",
+     "history": "0d183c53fd4d74c2",
+     "keys": 225,
+     "events": 237
+    },
+    "P0075": {
+     "final": "872073b6bb074969",
+     "history": "391f1144c19b932c",
+     "keys": 194,
+     "events": 209
+    },
+    "P0077": {
+     "final": "82e030a871cd578d",
+     "history": "1783fd54dd0411e4",
+     "keys": 1487,
+     "events": 1626
+    },
+    "P0079": {
+     "final": "da3ccc39191b9717",
+     "history": "63a421a1707c09b4",
+     "keys": 206,
+     "events": 226
+    },
+    "P0080": {
+     "final": "a7e3183cb91ca163",
+     "history": "3abf1df064057754",
+     "keys": 135,
+     "events": 143
+    },
+    "P0083": {
+     "final": "fc5b774f51614830",
+     "history": "19107c4fca51c287",
+     "keys": 163,
+     "events": 180
+    },
+    "P0085": {
+     "final": "5973c9d01fb9927c",
+     "history": "f8eaa659f9fbcd9e",
+     "keys": 305,
+     "events": 330
+    },
+    "P0086": {
+     "final": "0d44f67c392521ab",
+     "history": "0dafbbcd859fb581",
+     "keys": 3551,
+     "events": 4161
+    },
+    "P0091": {
+     "final": "0cecf5c2533d7915",
+     "history": "87d5e728d31a8bf8",
+     "keys": 1521,
+     "events": 1672
+    },
+    "P0093": {
+     "final": "bac3b432c08c7091",
+     "history": "b5d24b61b69e8ca9",
+     "keys": 251,
+     "events": 279
+    },
+    "P0095": {
+     "final": "03a6237b7975eac6",
+     "history": "13a0806b711bac40",
+     "keys": 168,
+     "events": 177
+    },
+    "P0099": {
+     "final": "8da7bd41d29701bf",
+     "history": "794100724ff46f31",
+     "keys": 221,
+     "events": 242
+    },
+    "P0101": {
+     "final": "c7cfef04321dcaae",
+     "history": "d7a18133c24f78fe",
+     "keys": 776,
+     "events": 846
+    },
+    "P0102": {
+     "final": "a6d7fe34ec454ede",
+     "history": "3169fdd625919f0e",
+     "keys": 173,
+     "events": 183
+    },
+    "P0104": {
+     "final": "cfba45bc3a66be25",
+     "history": "14112ba5056f0547",
+     "keys": 262,
+     "events": 297
+    },
+    "P0110": {
+     "final": "5d09f8ddc8021bf4",
+     "history": "5110e8795743fb7a",
+     "keys": 1683,
+     "events": 1932
+    },
+    "P0113": {
+     "final": "e57aa7266f8edf53",
+     "history": "c8a0f8d17fb01ced",
+     "keys": 1177,
+     "events": 1305
+    },
+    "P0114": {
+     "final": "9c13057686bdec27",
+     "history": "0df283bfdb9d1f8b",
+     "keys": 154,
+     "events": 163
+    },
+    "P0115": {
+     "final": "bc51fe0508cd168c",
+     "history": "ec60abfd0dd6fde3",
+     "keys": 140,
+     "events": 149
+    },
+    "P0116": {
+     "final": "275ad3b6cceaffd7",
+     "history": "2fa13f167c7bc55a",
+     "keys": 962,
+     "events": 1125
+    },
+    "P0121": {
+     "final": "67c89a9a972563c9",
+     "history": "d5a32b8a85a709c5",
+     "keys": 1569,
+     "events": 1794
+    },
+    "P0122": {
+     "final": "b913d02be57d25ef",
+     "history": "ece5e157962cfec3",
+     "keys": 1214,
+     "events": 1378
+    },
+    "P0125": {
+     "final": "87184add1b7aa1cc",
+     "history": "80255a9a0da47703",
+     "keys": 173,
+     "events": 183
+    },
+    "P0127": {
+     "final": "93c45c1fec7962a9",
+     "history": "e25d47cfc06404ff",
+     "keys": 256,
+     "events": 285
+    },
+    "P0131": {
+     "final": "754076a9d8e3c358",
+     "history": "dc8ed0e818dbd6ec",
+     "keys": 161,
+     "events": 174
+    },
+    "P0132": {
+     "final": "d5166d3a44880f5a",
+     "history": "8d9668ce6be3d3b8",
+     "keys": 1153,
+     "events": 1268
+    },
+    "P0135": {
+     "final": "fb70802687094019",
+     "history": "b70724cb2ba2fcbd",
+     "keys": 154,
+     "events": 163
+    },
+    "P0136": {
+     "final": "d570a3274392a6a2",
+     "history": "d5d0e4d0e4dcd035",
+     "keys": 744,
+     "events": 843
+    },
+    "P0141": {
+     "final": "80c0cf6bebe6f592",
+     "history": "1084117c05702fe9",
+     "keys": 277,
+     "events": 312
+    },
+    "P0143": {
+     "final": "ca4ca5a75fa2e1b0",
+     "history": "94f5d3bad9f7a145",
+     "keys": 156,
+     "events": 168
+    },
+    "P0144": {
+     "final": "3c69b6b3c026f44d",
+     "history": "af1531690d7c457d",
+     "keys": 566,
+     "events": 623
+    },
+    "P0147": {
+     "final": "f99e67f1a73826f3",
+     "history": "c9835da064ef23ac",
+     "keys": 296,
+     "events": 323
+    },
+    "P0149": {
+     "final": "510ab40243264759",
+     "history": "6f605b972cd9f801",
+     "keys": 154,
+     "events": 163
+    },
+    "P0152": {
+     "final": "d3d845d2eb8abc8a",
+     "history": "8ac7b20c56ad0af8",
+     "keys": 667,
+     "events": 728
+    },
+    "P0153": {
+     "final": "1e486716fa53307d",
+     "history": "83567000a71a81ce",
+     "keys": 307,
+     "events": 336
+    },
+    "P0154": {
+     "final": "340e7f9144b83332",
+     "history": "b6b7549db97e6770",
+     "keys": 3566,
+     "events": 4226
+    },
+    "P0157": {
+     "final": "de7db6a239b00fed",
+     "history": "3a7b072536bd989d",
+     "keys": 222,
+     "events": 249
+    },
+    "P0158": {
+     "final": "65377232e70ddf8c",
+     "history": "3a693cd8ea1fa7f8",
+     "keys": 449,
+     "events": 499
+    },
+    "P0161": {
+     "final": "ce6a9cbfa2e84055",
+     "history": "6b07949279c9c5cb",
+     "keys": 1646,
+     "events": 1878
+    },
+    "P0162": {
+     "final": "c32341c755fb7400",
+     "history": "00f3a926bef93152",
+     "keys": 1130,
+     "events": 1248
+    },
+    "P0164": {
+     "final": "a8903ce52b724bce",
+     "history": "c36ef5fe0acba1b5",
+     "keys": 239,
+     "events": 257
+    },
+    "P0166": {
+     "final": "4dbca6263c56cbce",
+     "history": "c4aac0785ad592d0",
+     "keys": 300,
+     "events": 336
+    },
+    "P0170": {
+     "final": "d450fc9c95d3578e",
+     "history": "575f37b011aa6292",
+     "keys": 178,
+     "events": 189
+    },
+    "P0171": {
+     "final": "62a0ab293819f0e5",
+     "history": "dffe4516d183b9b0",
+     "keys": 178,
+     "events": 189
+    },
+    "P0173": {
+     "final": "94d6b61604c6d828",
+     "history": "992f2096dd7e80c8",
+     "keys": 252,
+     "events": 274
+    },
+    "P0175": {
+     "final": "5dbf657cd90ffb35",
+     "history": "5f87a2d08e732517",
+     "keys": 257,
+     "events": 281
+    },
+    "P0181": {
+     "final": "af8b01c40d136881",
+     "history": "5c8155332df23fb8",
+     "keys": 135,
+     "events": 143
+    },
+    "P0183": {
+     "final": "3c169792dc825054",
+     "history": "8d1d5cd8a5c3dc51",
+     "keys": 109,
+     "events": 116
+    },
+    "P0185": {
+     "final": "9e9b5749f7d8c56a",
+     "history": "141c3b043c36b5f9",
+     "keys": 208,
+     "events": 222
+    },
+    "P0192": {
+     "final": "ac47bc740a86a0f0",
+     "history": "c0bf804ad44cdea4",
+     "keys": 173,
+     "events": 183
+    },
+    "P0194": {
+     "final": "10d9ea0a172f6761",
+     "history": "c61afe528b970fd1",
+     "keys": 135,
+     "events": 143
+    },
+    "P0197": {
+     "final": "249b9a1fa5fbd560",
+     "history": "83823e3c5575f272",
+     "keys": 94,
+     "events": 103
+    },
+    "P0202": {
+     "final": "3e1700257b2804fe",
+     "history": "b2c8bc74825af3e5",
+     "keys": 427,
+     "events": 467
+    },
+    "P0203": {
+     "final": "8fed01e4bc242535",
+     "history": "87336cb75c858ded",
+     "keys": 220,
+     "events": 240
+    },
+    "P0206": {
+     "final": "bab4f2bb35dda9db",
+     "history": "8312693d641d0b1e",
+     "keys": 349,
+     "events": 381
+    },
+    "P0212": {
+     "final": "44852ed3003b3155",
+     "history": "71ffcc10f5607511",
+     "keys": 1104,
+     "events": 1205
+    },
+    "P0213": {
+     "final": "b99a22afa00b62dd",
+     "history": "b6e935ecd8ee36d8",
+     "keys": 4106,
+     "events": 4860
+    },
+    "P0215": {
+     "final": "89fea42ee93c393d",
+     "history": "a8f32f437c7d0aa1",
+     "keys": 1074,
+     "events": 1170
+    },
+    "P0216": {
+     "final": "9bd2996cc087b668",
+     "history": "e2cf626e78b884be",
+     "keys": 161,
+     "events": 170
+    },
+    "P0218": {
+     "final": "abf45f124557a02c",
+     "history": "bee212ab1290cbd8",
+     "keys": 279,
+     "events": 318
+    },
+    "P0219": {
+     "final": "a3090ff7d24bfd44",
+     "history": "5e388f6a3e899704",
+     "keys": 97,
+     "events": 103
+    },
+    "P0229": {
+     "final": "61aeda3b9a73195d",
+     "history": "46becfa73012dd11",
+     "keys": 275,
+     "events": 290
+    },
+    "P0232": {
+     "final": "dcd1f39c0aa2f411",
+     "history": "12d7e2bbf746e10c",
+     "keys": 151,
+     "events": 162
+    },
+    "P0235": {
+     "final": "bb8406e6cfe25a1c",
+     "history": "e807003f0e59d080",
+     "keys": 1630,
+     "events": 1905
+    },
+    "P0239": {
+     "final": "70b3e7b44e5396e8",
+     "history": "3886a7350448888e",
+     "keys": 914,
+     "events": 998
+    },
+    "P0240": {
+     "final": "3e59af69014fd865",
+     "history": "569fd5bd9a111963",
+     "keys": 258,
+     "events": 276
+    },
+    "P0242": {
+     "final": "8ebfdadf0a0d8299",
+     "history": "ab8a5cfe758ed0ee",
+     "keys": 3557,
+     "events": 4235
+    },
+    "P0245": {
+     "final": "9182933e534df07b",
+     "history": "03b52f68e1c6d5d7",
+     "keys": 320,
+     "events": 353
+    },
+    "P0246": {
+     "final": "0f4db20967210fe8",
+     "history": "5eb539657f32702e",
+     "keys": 1304,
+     "events": 1482
+    },
+    "P0247": {
+     "final": "5e6365cb253ef939",
+     "history": "8cb896e60819e563",
+     "keys": 1083,
+     "events": 1216
+    },
+    "P0248": {
+     "final": "ac1c7a7ed7771c23",
+     "history": "48e9fe404aa5e96e",
+     "keys": 1020,
+     "events": 1136
+    },
+    "P0249": {
+     "final": "0b180d14e3fa7f94",
+     "history": "949073b3856cf969",
+     "keys": 328,
+     "events": 360
+    },
+    "P0254": {
+     "final": "4bf0d70851196150",
+     "history": "ecc405bd110f1039",
+     "keys": 765,
+     "events": 837
+    },
+    "P0256": {
+     "final": "2f9b86045342d454",
+     "history": "187a22df3316a82d",
+     "keys": 102,
+     "events": 109
+    },
+    "P0260": {
+     "final": "e8bcf1f01e4e65e2",
+     "history": "bea3a1b196393027",
+     "keys": 419,
+     "events": 460
+    },
+    "P0262": {
+     "final": "e2cc75bcec241f50",
+     "history": "2035cabcfa21120f",
+     "keys": 1081,
+     "events": 1211
+    },
+    "P0267": {
+     "final": "991e4dce83c6d8eb",
+     "history": "916dc6c3d3897d40",
+     "keys": 381,
+     "events": 419
+    },
+    "P0270": {
+     "final": "b39807ff623e0608",
+     "history": "fd07922ad7e3a642",
+     "keys": 183,
+     "events": 202
+    },
+    "P0273": {
+     "final": "fc3698b926b69935",
+     "history": "d336937ceeca674e",
+     "keys": 950,
+     "events": 1065
+    },
+    "P0276": {
+     "final": "f6c2f58a53dc1142",
+     "history": "831fcd0b495274aa",
+     "keys": 906,
+     "events": 1014
+    },
+    "P0278": {
+     "final": "021927feb5bbf7b4",
+     "history": "061ae5c38d78fa08",
+     "keys": 869,
+     "events": 949
+    },
+    "P0279": {
+     "final": "f70a789142899a11",
+     "history": "f36c998e51a145f3",
+     "keys": 717,
+     "events": 803
+    },
+    "P0280": {
+     "final": "46462e2ccbad418e",
+     "history": "abc137f9d5f64523",
+     "keys": 1030,
+     "events": 1119
+    },
+    "P0282": {
+     "final": "71be1989e17a2fe8",
+     "history": "af46fe57149b7f17",
+     "keys": 173,
+     "events": 183
+    },
+    "P0283": {
+     "final": "0851dc3ce62dec41",
+     "history": "ee531e0b8ac53951",
+     "keys": 218,
+     "events": 230
+    },
+    "P0290": {
+     "final": "b78e515863e5952e",
+     "history": "03cdbe4bd13b2bec",
+     "keys": 96,
+     "events": 103
+    },
+    "P0291": {
+     "final": "1d97330fe40b65fb",
+     "history": "acf4d0c6b4e2ba0a",
+     "keys": 142,
+     "events": 155
+    },
+    "P0298": {
+     "final": "62bc087a4117ceb2",
+     "history": "8a204f815f7bab04",
+     "keys": 384,
+     "events": 420
+    },
+    "P0300": {
+     "final": "154abaafdada011b",
+     "history": "c35fd484a71792c9",
+     "keys": 204,
+     "events": 224
+    },
+    "P0301": {
+     "final": "30b7d6fbb6c20c37",
+     "history": "b45bf030256f635e",
+     "keys": 154,
+     "events": 163
+    },
+    "P0304": {
+     "final": "030808e4cb88f69c",
+     "history": "4b6e56cf376cf16a",
+     "keys": 430,
+     "events": 483
+    },
+    "P0311": {
+     "final": "3e93167973d667f0",
+     "history": "7368d33deaa3a618",
+     "keys": 343,
+     "events": 373
+    },
+    "P0312": {
+     "final": "fdfeae2ba01f95b6",
+     "history": "25672a703232b21f",
+     "keys": 705,
+     "events": 800
+    },
+    "P0313": {
+     "final": "49c14d607946296b",
+     "history": "bd6c9d3521869389",
+     "keys": 238,
+     "events": 260
+    },
+    "P0316": {
+     "final": "773d69f66733c395",
+     "history": "ed4521b51aad6ed5",
+     "keys": 114,
+     "events": 128
+    },
+    "P0317": {
+     "final": "5ec989737df265a7",
+     "history": "51c6702bec4fbec8",
+     "keys": 1535,
+     "events": 1822
+    },
+    "P0319": {
+     "final": "ed149ff2f8b01833",
+     "history": "b3eb1cb53db426f9",
+     "keys": 2364,
+     "events": 2657
+    },
+    "P0322": {
+     "final": "38d187ed45691f2e",
+     "history": "d1bcc376c56d3ac8",
+     "keys": 888,
+     "events": 962
+    },
+    "P0323": {
+     "final": "eed1a28c286a395c",
+     "history": "f0b65f798744bfce",
+     "keys": 1037,
+     "events": 1133
+    },
+    "P0325": {
+     "final": "ff0bdcfefdec691d",
+     "history": "11061a2ec0e5d344",
+     "keys": 130,
+     "events": 137
+    },
+    "P0326": {
+     "final": "54776781ce9c09b9",
+     "history": "fda71c1720776f90",
+     "keys": 1813,
+     "events": 2073
+    },
+    "P0327": {
+     "final": "d7cbe09364b76ca9",
+     "history": "85bdfc4699fd0a5c",
+     "keys": 154,
+     "events": 163
+    },
+    "P0328": {
+     "final": "3e637a5c483a54b8",
+     "history": "4c4f3cbfecafa3c0",
+     "keys": 1590,
+     "events": 1775
+    },
+    "P0329": {
+     "final": "5284a4a34d08a3d1",
+     "history": "7972077121778f00",
+     "keys": 1131,
+     "events": 1277
+    },
+    "P0330": {
+     "final": "932f06840606c21b",
+     "history": "8b256a83ab402b7a",
+     "keys": 192,
+     "events": 203
+    },
+    "P0332": {
+     "final": "bd47737be2ad60db",
+     "history": "9f78d192753132cf",
+     "keys": 1580,
+     "events": 1743
+    },
+    "P0333": {
+     "final": "81291ee2392fef23",
+     "history": "629e9820eee49ef3",
+     "keys": 423,
+     "events": 451
+    },
+    "P0334": {
+     "final": "b8c7d6757dced8bc",
+     "history": "ac7a7ea54d21dd70",
+     "keys": 1074,
+     "events": 1210
+    },
+    "P0339": {
+     "final": "ba3a96a0076fc57a",
+     "history": "666cd04149809b23",
+     "keys": 857,
+     "events": 959
+    },
+    "P0342": {
+     "final": "ae982b5f39e06b04",
+     "history": "3677f0a2689362c2",
+     "keys": 3473,
+     "events": 3833
+    },
+    "P0343": {
+     "final": "7d9cfcc3a01390de",
+     "history": "966334fb93ca16ae",
+     "keys": 171,
+     "events": 188
+    },
+    "P0345": {
+     "final": "e311712edcd0f43f",
+     "history": "954d162dbe550dc3",
+     "keys": 377,
+     "events": 440
+    },
+    "P0346": {
+     "final": "b742f80e5327c724",
+     "history": "8eded757d41f7671",
+     "keys": 140,
+     "events": 149
+    },
+    "P0347": {
+     "final": "3b4eee05d1f1636b",
+     "history": "7bb68c436bcee80d",
+     "keys": 255,
+     "events": 289
+    },
+    "P0349": {
+     "final": "5fe28cfa3c726ef4",
+     "history": "12370db55013a498",
+     "keys": 2368,
+     "events": 2655
+    },
+    "P0350": {
+     "final": "48c5306f99da2c12",
+     "history": "2ecc23f772552e65",
+     "keys": 192,
+     "events": 203
+    },
+    "P0351": {
+     "final": "671ac2e86f0b9b53",
+     "history": "be071852a950a596",
+     "keys": 1392,
+     "events": 1580
+    },
+    "P0354": {
+     "final": "33f6f54b11f5f1d8",
+     "history": "61b3a061e16bea46",
+     "keys": 1057,
+     "events": 1193
+    },
+    "P0355": {
+     "final": "7e82ee4220b94723",
+     "history": "f6b7f946089d6641",
+     "keys": 170,
+     "events": 183
+    },
+    "P0359": {
+     "final": "3bec02c92480d78c",
+     "history": "6c971ca2c848d03b",
+     "keys": 237,
+     "events": 257
+    },
+    "P0363": {
+     "final": "f48513f8f4c8ff47",
+     "history": "3ddf8c210a74c6fb",
+     "keys": 238,
+     "events": 259
+    },
+    "P0365": {
+     "final": "e510b1fa2dd4fec9",
+     "history": "5a6c33348b54c37b",
+     "keys": 118,
+     "events": 129
+    },
+    "P0368": {
+     "final": "a8a89935366f64d5",
+     "history": "f85b7b859458de68",
+     "keys": 3825,
+     "events": 4491
+    },
+    "P0369": {
+     "final": "70c1cb5c750f2ae6",
+     "history": "ea34610cb449fe90",
+     "keys": 132,
+     "events": 143
+    },
+    "P0370": {
+     "final": "eca96a7189362c56",
+     "history": "aa654882fb1abfa8",
+     "keys": 128,
+     "events": 142
+    },
+    "P0372": {
+     "final": "d8e5082dc8e1ee9e",
+     "history": "94b6d0df3d9eb3af",
+     "keys": 921,
+     "events": 1031
+    },
+    "P0375": {
+     "final": "035e70049fa9e1b2",
+     "history": "5e642a9e6b212be1",
+     "keys": 165,
+     "events": 176
+    },
+    "P0376": {
+     "final": "99318a03fc321220",
+     "history": "1558625f6e6f2cf9",
+     "keys": 4014,
+     "events": 4456
+    },
+    "P0377": {
+     "final": "83a381b9a8b5265c",
+     "history": "9c1e49c2cab856e7",
+     "keys": 3219,
+     "events": 3776
+    },
+    "P0378": {
+     "final": "456ac60757ea5de2",
+     "history": "bd9865fef4fcb1d9",
+     "keys": 119,
+     "events": 135
+    },
+    "P0379": {
+     "final": "05f045651e7c07bf",
+     "history": "179af69d1bb14669",
+     "keys": 618,
+     "events": 692
+    },
+    "P0387": {
+     "final": "1bd80a366353b3c5",
+     "history": "8c67a71f38124f6a",
+     "keys": 932,
+     "events": 1029
+    },
+    "P0388": {
+     "final": "0c3616c9bcfd204c",
+     "history": "8a47b12f13e18a22",
+     "keys": 1640,
+     "events": 1913
+    },
+    "P0391": {
+     "final": "f0c1ad9d621c2c4b",
+     "history": "ddc1c43ed2138f29",
+     "keys": 1604,
+     "events": 1848
+    },
+    "P0396": {
+     "final": "9045ef1aef29caa3",
+     "history": "ed1efc3e9f7a5768",
+     "keys": 1753,
+     "events": 2074
+    },
+    "P0398": {
+     "final": "5baf861bd6a75664",
+     "history": "45d59e62369084b5",
+     "keys": 836,
+     "events": 910
+    },
+    "P0404": {
+     "final": "54e0e6e9cf9480b8",
+     "history": "55936f214b2baafc",
+     "keys": 1011,
+     "events": 1166
+    },
+    "P0409": {
+     "final": "d0e92f84bf5391ed",
+     "history": "ae0f27d1abf7ab5c",
+     "keys": 1723,
+     "events": 1953
+    },
+    "P0410": {
+     "final": "de09212b7fde0091",
+     "history": "3a27716779a60e16",
+     "keys": 1477,
+     "events": 1682
+    },
+    "P0417": {
+     "final": "1e8dbc6f23ee56dc",
+     "history": "5c74d678dc522009",
+     "keys": 135,
+     "events": 143
+    },
+    "P0422": {
+     "final": "944890eaa376a6e2",
+     "history": "4b2cfc0e8ef407fd",
+     "keys": 906,
+     "events": 1017
+    },
+    "P0425": {
+     "final": "bfb02d087bd7d2e2",
+     "history": "71614c35e897afbf",
+     "keys": 706,
+     "events": 780
+    },
+    "P0427": {
+     "final": "f91403ec7ebd4acf",
+     "history": "3d1e840622e963a1",
+     "keys": 1229,
+     "events": 1356
+    },
+    "P0429": {
+     "final": "8f7f57dae3281b58",
+     "history": "b7b4e9ad7cb2f3a4",
+     "keys": 296,
+     "events": 335
+    },
+    "P0431": {
+     "final": "fa69cc9969ed2e5b",
+     "history": "4f0a6574db1b0a36",
+     "keys": 3071,
+     "events": 3643
+    },
+    "P0433": {
+     "final": "d2e24ea568eb6cc5",
+     "history": "8b3949cf6d4e0d94",
+     "keys": 125,
+     "events": 136
+    },
+    "P0435": {
+     "final": "9cc474cdcd87affc",
+     "history": "e3029a3b9d972cc8",
+     "keys": 783,
+     "events": 858
+    },
+    "P0438": {
+     "final": "e3bb4869756f1630",
+     "history": "5c9fafaf8b525527",
+     "keys": 135,
+     "events": 143
+    },
+    "P0442": {
+     "final": "e530a773b1104b44",
+     "history": "510ad99f340d2873",
+     "keys": 275,
+     "events": 290
+    },
+    "P0444": {
+     "final": "331610275f8e090f",
+     "history": "d2e2983066ca7ed4",
+     "keys": 1381,
+     "events": 1590
+    },
+    "P0446": {
+     "final": "6808f16ee2e4f65c",
+     "history": "59b0d961858d38a8",
+     "keys": 707,
+     "events": 778
+    },
+    "P0449": {
+     "final": "52f8dcf3b9b1880f",
+     "history": "7bdff0a069c56aed",
+     "keys": 1277,
+     "events": 1396
+    },
+    "P0454": {
+     "final": "1590678fc6163cd0",
+     "history": "42e67efdbc05e196",
+     "keys": 192,
+     "events": 203
+    },
+    "P0460": {
+     "final": "9a922e8a5236848c",
+     "history": "decc6ff0dd650962",
+     "keys": 319,
+     "events": 356
+    },
+    "P0462": {
+     "final": "910e72f521fbe435",
+     "history": "dc1a80560a144e3b",
+     "keys": 192,
+     "events": 203
+    },
+    "P0466": {
+     "final": "7be21bd3cdb37c49",
+     "history": "5083d4b8a0b763f1",
+     "keys": 1182,
+     "events": 1303
+    },
+    "P0467": {
+     "final": "6861a5e80dc104a6",
+     "history": "bf643b816affae14",
+     "keys": 173,
+     "events": 183
+    },
+    "P0472": {
+     "final": "7a5cae6438119665",
+     "history": "21e986455eb95740",
+     "keys": 1935,
+     "events": 2178
+    },
+    "P0475": {
+     "final": "e7d1db906e3de465",
+     "history": "6ff11231745eac54",
+     "keys": 1712,
+     "events": 2033
+    },
+    "P0476": {
+     "final": "18cc1e2b6bca1aa6",
+     "history": "5965b76a730e2928",
+     "keys": 322,
+     "events": 352
+    },
+    "P0477": {
+     "final": "4d4342eb49ee0824",
+     "history": "4803b6d63631964c",
+     "keys": 232,
+     "events": 259
+    },
+    "P0479": {
+     "final": "bbdd364249d22e8b",
+     "history": "998c4fccfe73f7ae",
+     "keys": 957,
+     "events": 1057
+    },
+    "P0481": {
+     "final": "8e60ae280545360c",
+     "history": "a3157e225ea497a1",
+     "keys": 160,
+     "events": 170
+    },
+    "P0483": {
+     "final": "b79c27189bbcb7f2",
+     "history": "0421c0a54d134750",
+     "keys": 233,
+     "events": 255
+    },
+    "P0484": {
+     "final": "52a3e8902ea2f6a8",
+     "history": "264edb6e1df6100f",
+     "keys": 3628,
+     "events": 4313
+    },
+    "P0486": {
+     "final": "46c331ad911d15b8",
+     "history": "acf21d064415d924",
+     "keys": 1092,
+     "events": 1198
+    },
+    "P0490": {
+     "final": "a48003d26b59799b",
+     "history": "211531d862b2f29f",
+     "keys": 1126,
+     "events": 1267
+    },
+    "P0491": {
+     "final": "fe32c144e64327be",
+     "history": "eb70501158bab4fc",
+     "keys": 165,
+     "events": 175
+    },
+    "P0495": {
+     "final": "e8ae79178db7fb3e",
+     "history": "68b3e73aa8d80d8f",
+     "keys": 276,
+     "events": 309
+    },
+    "P0498": {
+     "final": "f5847703539706d0",
+     "history": "02f14abcad08d77d",
+     "keys": 154,
+     "events": 163
+    },
+    "P0500": {
+     "final": "ff588ee99c5740b8",
+     "history": "a48c1015f2d990fd",
+     "keys": 168,
+     "events": 177
+    }
+   },
+   "properties": {
+    "Delete": {
+     "final": "297325833df1ef38",
+     "history": "fb5434ce94879a09",
+     "keys": 222
+    },
+    "Individual": {
+     "final": "10478fc8dc395917",
+     "history": "2f17742ae39376fd",
+     "keys": 561
+    },
+    "absRiseMet": {
+     "final": "2dadeb0ff3dbfa39",
+     "history": "2dadeb0ff3dbfa39",
+     "keys": 2798
+    },
+    "admittedAt": {
+     "final": "ab147c09aa1af0ee",
+     "history": "ab147c09aa1af0ee",
+     "keys": 200
+    },
+    "assessment": {
+     "final": "248c94d01f6e4f50",
+     "history": "2b74bfdb05d6bf5d",
+     "keys": 3286
+    },
+    "availableAt": {
+     "final": "1c5b31643cbdff5a",
+     "history": "1c5b31643cbdff5a",
+     "keys": 14434
+    },
+    "baseline": {
+     "final": "cb0e5f6c6221e363",
+     "history": "0047749c6c14f636",
+     "keys": 2812
+    },
+    "baselineImputed": {
+     "final": "511234e1c8c020fc",
+     "history": "511234e1c8c020fc",
+     "keys": 200
+    },
+    "baselineMin7d": {
+     "final": "04c724fb3781a857",
+     "history": "eda2033ce537b268",
+     "keys": 2812
+    },
+    "baselineObservation": {
+     "final": "2c212008fd419fab",
+     "history": "78f281c0160ca3a8",
+     "keys": 2812
+    },
+    "baselinePreAdmission": {
+     "final": "f7ff44bc1d8b8c42",
+     "history": "673ae0b8905c0eb0",
+     "keys": 111
+    },
+    "basis": {
+     "final": "e4159b7c548f4713",
+     "history": "2d333edde58b03e7",
+     "keys": 169
+    },
+    "caseBaseline": {
+     "final": "75659fa62e988348",
+     "history": "b8c0d044bee8bdb0",
+     "keys": 91
+    },
+    "caseBaselineObservation": {
+     "final": "a9cf8fcbeb76990d",
+     "history": "bf8e0cbcdef4c4af",
+     "keys": 91
+    },
+    "caseLabel": {
+     "final": "9cb0b937e79cda90",
+     "history": "9cb0b937e79cda90",
+     "keys": 104
+    },
+    "creatinineEvidence": {
+     "final": "6dbaca3eccd6ddc8",
+     "history": "546b505f32bb15c7",
+     "keys": 104
+    },
+    "dischargedAt": {
+     "final": "f14906848b7ded99",
+     "history": "f14906848b7ded99",
+     "keys": 200
+    },
+    "drug": {
+     "final": "c0bb3f08e0632c60",
+     "history": "c0bb3f08e0632c60",
+     "keys": 72
+    },
+    "endedAt": {
+     "final": "09d746c05e20f31d",
+     "history": "09d746c05e20f31d",
+     "keys": 125
+    },
+    "episodeStatus": {
+     "final": "6a25a6e79fc0c36c",
+     "history": "0e13a2b6948ec9fd",
+     "keys": 104
+    },
+    "lastAbnormalAt": {
+     "final": "a044313ccb4c887a",
+     "history": "ac392c897dc42204",
+     "keys": 104
+    },
+    "lastScrAt": {
+     "final": "9cce7ed628a859fd",
+     "history": "d7dff11694c59bf7",
+     "keys": 104
+    },
+    "lowerLimit": {
+     "final": "90f09b0de3e97b6e",
+     "history": "90f09b0de3e97b6e",
+     "keys": 104
+    },
+    "method": {
+     "final": "ec753bb44fdc9e24",
+     "history": "5fbe44399b4334fe",
+     "keys": 3025
+    },
+    "missing": {
+     "final": "229eeea6f99871b6",
+     "history": "d92cd9e46e990e9b",
+     "keys": 5808
+    },
+    "n48h": {
+     "final": "b557311ab605503e",
+     "history": "d195a95b9b38b7fc",
+     "keys": 3286
+    },
+    "n7d": {
+     "final": "11c02bae095c8bc7",
+     "history": "cdbb44793fae6772",
+     "keys": 3286
+    },
+    "nephrotoxicActive": {
+     "final": "cc5a63435cc1d7cc",
+     "history": "0401f8193fee08c7",
+     "keys": 31
+    },
+    "observedAt": {
+     "final": "c02679b816bad32b",
+     "history": "c02679b816bad32b",
+     "keys": 14309
+    },
+    "onsetAt": {
+     "final": "99f897bc89a2c37c",
+     "history": "4d6ef1ff6d988b74",
+     "keys": 104
+    },
+    "onsetBoundObservation": {
+     "final": "4d944cbc3ba73ac8",
+     "history": "394b1c01d9e749ae",
+     "keys": 104
+    },
+    "onsetIntervention": {
+     "final": "84a71f1c9abc5e12",
+     "history": "84a71f1c9abc5e12",
+     "keys": 12
+    },
+    "onsetNotBefore": {
+     "final": "a236795ae568fa54",
+     "history": "72a02c7e6ee2baf2",
+     "keys": 104
+    },
+    "onsetObservation": {
+     "final": "536387829ca2d25d",
+     "history": "b88a682bfd15f702",
+     "keys": 104
+    },
+    "onsetScrObservation": {
+     "final": "578f2301ae0dab52",
+     "history": "8d1e9cce6a7f8199",
+     "keys": 91
+    },
+    "onsetUoObservation": {
+     "final": "c2d9774b66b7d22e",
+     "history": "c2d9774b66b7d22e",
+     "keys": 49
+    },
+    "openCase": {
+     "final": "7bed532cbc274b93",
+     "history": "7bed532cbc274b93",
+     "keys": 104
+    },
+    "patient": {
+     "final": "67bc217856265488",
+     "history": "67bc217856265488",
+     "keys": 14538
+    },
+    "priorMin48h": {
+     "final": "68742be61554357f",
+     "history": "66bce296db4911e0",
+     "keys": 2798
+    },
+    "priorMinObservation": {
+     "final": "47039aeaf0e30a5c",
+     "history": "d45342157650e941",
+     "keys": 2798
+    },
+    "ratio": {
+     "final": "516559ff53a99c8f",
+     "history": "04f1d645bd9964e6",
+     "keys": 2812
+    },
+    "recMeasureWeight": {
+     "final": "31ccbcad417c3453",
+     "history": "31ccbcad417c3453",
+     "keys": 104
+    },
+    "recRRTEvaluation": {
+     "final": "c465e96f0f1face8",
+     "history": "6dbb461f582b2b6f",
+     "keys": 104
+    },
+    "recRepeatScr": {
+     "final": "b8a5b2732ec41bb4",
+     "history": "c5df6dd130467937",
+     "keys": 104
+    },
+    "recReviewNephrotoxics": {
+     "final": "a842871e6a2d862b",
+     "history": "41f5a6312ae61eef",
+     "keys": 104
+    },
+    "recognitionDelay": {
+     "final": "96565fc13e4c595f",
+     "history": "1d61cb5f44860aa5",
+     "keys": 169
+    },
+    "recognizedAt": {
+     "final": "3d34334db6dbc048",
+     "history": "725d7bed0dc74d88",
+     "keys": 169
+    },
+    "recoveryFrom": {
+     "final": "57179c25df309ba0",
+     "history": "ab89ddaf6768d700",
+     "keys": 88
+    },
+    "resolvedAt": {
+     "final": "f297b55477d9fc9c",
+     "history": "f297b55477d9fc9c",
+     "keys": 84
+    },
+    "rise48h": {
+     "final": "829d521cd9666951",
+     "history": "5ccf5e3ff8df01d9",
+     "keys": 2798
+    },
+    "rrtEvidence": {
+     "final": "da0862dedf745cc3",
+     "history": "52fc64ba0e3d7aea",
+     "keys": 12
+    },
+    "setting": {
+     "final": "3c0205b028c19ba0",
+     "history": "3c0205b028c19ba0",
+     "keys": 3286
+    },
+    "sourceRef": {
+     "final": "e5bedbb94687f61c",
+     "history": "e5bedbb94687f61c",
+     "keys": 14434
+    },
+    "stage": {
+     "final": "b3bedde5bf2f7067",
+     "history": "18e5f442c28e2d29",
+     "keys": 104
+    },
+    "stageObservedAt": {
+     "final": "b7a51f150d186b6d",
+     "history": "2f9f91555021fb75",
+     "keys": 169
+    },
+    "stageScr": {
+     "final": "0cd20252a77af89a",
+     "history": "0cd20252a77af89a",
+     "keys": 2812
+    },
+    "stageUo": {
+     "final": "1895b3dff0bd42cf",
+     "history": "1895b3dff0bd42cf",
+     "keys": 5481
+    },
+    "startedAt": {
+     "final": "472df11f9ceb4424",
+     "history": "472df11f9ceb4424",
+     "keys": 125
+    },
+    "uo12h": {
+     "final": "8c5de85249ce5940",
+     "history": "8c5de85249ce5940",
+     "keys": 3006
+    },
+    "uo24h": {
+     "final": "ac77370037089ba4",
+     "history": "ac77370037089ba4",
+     "keys": 959
+    },
+    "uo6h": {
+     "final": "b0d481594cb1533f",
+     "history": "b0d481594cb1533f",
+     "keys": 5481
+    },
+    "uoEvidence": {
+     "final": "2a7d26db24e31ae0",
+     "history": "fb17a37ea3da06b7",
+     "keys": 49
+    },
+    "uoFrozen": {
+     "final": "9983ebbe4aec8fcf",
+     "history": "9983ebbe4aec8fcf",
+     "keys": 10794
+    },
+    "value": {
+     "final": "9857d49d40394d06",
+     "history": "9857d49d40394d06",
+     "keys": 14309
+    },
+    "weightKg": {
+     "final": "a2698ba906900757",
+     "history": "a2698ba906900757",
+     "keys": 9395
+    },
+    "weightObservation": {
+     "final": "a89f8af6cc2c1b7c",
+     "history": "a89f8af6cc2c1b7c",
+     "keys": 9395
+    }
+   }
+  },
+  "train-oracle": {
+   "engineCommit": "b36a4751",
+   "engineBuiltAt": "2026-11-19T16:59:38.090Z",
+   "modelSha": "082d3c47e2458d1a",
+   "initSha": "1947e4f3c66464d8",
+   "oracle": true,
+   "stream": "../../../generator/out/stream_train.jsonl",
+   "patients": {
+    "P0001": {
+     "final": "40830f8129be5499",
+     "history": "91c407b32d78091b",
+     "keys": 998,
+     "events": 1179
+    },
+    "P0003": {
+     "final": "1bfe786ecabb5e29",
+     "history": "43f3ba4ec86bce33",
+     "keys": 571,
+     "events": 629
+    },
+    "P0004": {
+     "final": "d24f834ee39ff803",
+     "history": "71b8e7437067b8fa",
+     "keys": 1576,
+     "events": 1716
+    },
+    "P0007": {
+     "final": "d1031261e9395f37",
+     "history": "f514cedf209a2c2f",
+     "keys": 204,
+     "events": 216
+    },
+    "P0008": {
+     "final": "ab8b78a4224f6604",
+     "history": "11ba3cf8c6880d39",
+     "keys": 296,
+     "events": 326
+    },
+    "P0009": {
+     "final": "4854f2e86da05aeb",
+     "history": "e250989ed773bc48",
+     "keys": 376,
+     "events": 416
+    },
+    "P0012": {
+     "final": "d4fcfa35fc4963ae",
+     "history": "f434e49e2a5a12d9",
+     "keys": 154,
+     "events": 169
+    },
+    "P0016": {
+     "final": "14f1ba04a16a6f8a",
+     "history": "fb82e5e54b304eb1",
+     "keys": 2658,
+     "events": 2997
+    },
+    "P0021": {
+     "final": "e07d3783a3ef458a",
+     "history": "3defa671e3e5daad",
+     "keys": 128,
+     "events": 136
+    },
+    "P0022": {
+     "final": "2e3a66cfaf338a45",
+     "history": "90addfaa3517328c",
+     "keys": 2783,
+     "events": 3273
+    },
+    "P0023": {
+     "final": "58d84185769a20ab",
+     "history": "662e59dc373ca05f",
+     "keys": 1404,
+     "events": 1533
+    },
+    "P0028": {
+     "final": "856d9b9bfaaf57d1",
+     "history": "e39907a551a307cd",
+     "keys": 1404,
+     "events": 1525
+    },
+    "P0029": {
+     "final": "977e75cbbc0aac68",
+     "history": "edf674ec706c9e28",
+     "keys": 211,
+     "events": 223
+    },
+    "P0031": {
+     "final": "23dfb5caf7ce11ce",
+     "history": "2edca18be678d842",
+     "keys": 3005,
+     "events": 3287
+    },
+    "P0032": {
+     "final": "f1af50c15fae54dd",
+     "history": "5e9a759cdfda8194",
+     "keys": 234,
+     "events": 253
+    },
+    "P0034": {
+     "final": "bab6961843d5a10b",
+     "history": "97eeb08c6941f7e4",
+     "keys": 1697,
+     "events": 1941
+    },
+    "P0036": {
+     "final": "843aab840f0303e0",
+     "history": "7956072744bf1654",
+     "keys": 181,
+     "events": 201
+    },
+    "P0037": {
+     "final": "68e7be81750adae7",
+     "history": "aed29bae1012b6b5",
+     "keys": 3477,
+     "events": 4150
+    },
+    "P0038": {
+     "final": "94bae4ba5af0e435",
+     "history": "cdd4f5e96dec5895",
+     "keys": 329,
+     "events": 354
+    },
+    "P0040": {
+     "final": "f585e6b12656ad9c",
+     "history": "65830a4f662c5d5f",
+     "keys": 135,
+     "events": 143
+    },
+    "P0044": {
+     "final": "28dc72a62bb9ae93",
+     "history": "4250b1a25ef95435",
+     "keys": 937,
+     "events": 1044
+    },
+    "P0045": {
+     "final": "ed3ca4e2d4f8fd5f",
+     "history": "272acbd5a96ce455",
+     "keys": 149,
+     "events": 157
+    },
+    "P0047": {
+     "final": "005322e611cbe8c1",
+     "history": "769298ddefccf9f3",
+     "keys": 5393,
+     "events": 6284
+    },
+    "P0049": {
+     "final": "b98cf2f52d6a1d58",
+     "history": "29478738704caec3",
+     "keys": 1410,
+     "events": 1536
+    },
+    "P0050": {
+     "final": "b813bb161f114bb9",
+     "history": "c41465a746e6941a",
+     "keys": 151,
+     "events": 162
+    },
+    "P0056": {
+     "final": "0d8024c2182baffe",
+     "history": "1d24c8db808ceaaf",
+     "keys": 2844,
+     "events": 3393
+    },
+    "P0058": {
+     "final": "61c32f9a3f6a306b",
+     "history": "2ea92f05f0e5bd51",
+     "keys": 242,
+     "events": 279
+    },
+    "P0061": {
+     "final": "8d6588de7f715ba8",
+     "history": "b34e05f0cfb8c353",
+     "keys": 924,
+     "events": 1035
+    },
+    "P0063": {
+     "final": "f645498b088198c7",
+     "history": "18efff2858c1eb54",
+     "keys": 199,
+     "events": 215
+    },
+    "P0069": {
+     "final": "591f778919ccfd37",
+     "history": "42ba5c95740d93a9",
+     "keys": 225,
+     "events": 237
+    },
+    "P0075": {
+     "final": "14b7939d90d1ed8e",
+     "history": "b425e31a4042c79a",
+     "keys": 194,
+     "events": 209
+    },
+    "P0077": {
+     "final": "0d4e91e1ffda0eb6",
+     "history": "47d52b72ca6bb13e",
+     "keys": 1487,
+     "events": 1626
+    },
+    "P0079": {
+     "final": "01a3d5ea6e346a49",
+     "history": "bf378fb5506fd50c",
+     "keys": 206,
+     "events": 226
+    },
+    "P0080": {
+     "final": "571ae9bbac0ba025",
+     "history": "633566fc5d20dd01",
+     "keys": 135,
+     "events": 143
+    },
+    "P0083": {
+     "final": "afa5623e0858ceab",
+     "history": "3d352f6dc08e7974",
+     "keys": 163,
+     "events": 180
+    },
+    "P0085": {
+     "final": "fa2a7e13809df161",
+     "history": "905af51944ae3583",
+     "keys": 305,
+     "events": 330
+    },
+    "P0086": {
+     "final": "ea4b4b06f0163ab1",
+     "history": "c34ec32d6ae856ad",
+     "keys": 3551,
+     "events": 4169
+    },
+    "P0091": {
+     "final": "34a560c8373aa86d",
+     "history": "8c4e682764b35736",
+     "keys": 1522,
+     "events": 1669
+    },
+    "P0093": {
+     "final": "4611d5c1f6d12686",
+     "history": "b852c5ee7de9f9db",
+     "keys": 251,
+     "events": 279
+    },
+    "P0095": {
+     "final": "5dc86b216803eb6d",
+     "history": "6219746f21b77710",
+     "keys": 168,
+     "events": 177
+    },
+    "P0099": {
+     "final": "d227a515f2f8cf96",
+     "history": "1036bbf0e8092423",
+     "keys": 222,
+     "events": 246
+    },
+    "P0101": {
+     "final": "e55d969f3c8e087b",
+     "history": "aaff6f460391c53a",
+     "keys": 776,
+     "events": 846
+    },
+    "P0102": {
+     "final": "33ccc88dfda62ef1",
+     "history": "bf6ac5c31bdd358a",
+     "keys": 173,
+     "events": 183
+    },
+    "P0104": {
+     "final": "60d42d87e6d4aecf",
+     "history": "ce6c607258bb67a9",
+     "keys": 262,
+     "events": 297
+    },
+    "P0110": {
+     "final": "64fe2e2f0c992d56",
+     "history": "89c28cd4976c0b0a",
+     "keys": 1682,
+     "events": 1925
+    },
+    "P0113": {
+     "final": "283f8150ac18246b",
+     "history": "270ac2cd3e77f349",
+     "keys": 1177,
+     "events": 1305
+    },
+    "P0114": {
+     "final": "791df0d2fd84a930",
+     "history": "e6a610320d3bf045",
+     "keys": 154,
+     "events": 163
+    },
+    "P0115": {
+     "final": "e21cfe5b91314f54",
+     "history": "7865e89e135c77a3",
+     "keys": 140,
+     "events": 149
+    },
+    "P0116": {
+     "final": "69801993a8171607",
+     "history": "742b2a43a6c9cc3f",
+     "keys": 963,
+     "events": 1130
+    },
+    "P0121": {
+     "final": "941597d37ebd97a4",
+     "history": "5ea5da82cf74267a",
+     "keys": 1569,
+     "events": 1798
+    },
+    "P0122": {
+     "final": "ced5f736b9aa0621",
+     "history": "20c95e0600ad0531",
+     "keys": 1215,
+     "events": 1381
+    },
+    "P0125": {
+     "final": "63bb497ebfc6ab19",
+     "history": "e0f2f3b416e9ba53",
+     "keys": 173,
+     "events": 183
+    },
+    "P0127": {
+     "final": "0f89efa1a6431035",
+     "history": "0c0279892742c8af",
+     "keys": 257,
+     "events": 288
+    },
+    "P0131": {
+     "final": "dffd7a941022ff3e",
+     "history": "f9cfa7ef8c426caa",
+     "keys": 161,
+     "events": 174
+    },
+    "P0132": {
+     "final": "db04a625911b1d4d",
+     "history": "8b7a15cc84371057",
+     "keys": 1153,
+     "events": 1261
+    },
+    "P0135": {
+     "final": "253952f16aa7cf54",
+     "history": "120edc48f66be478",
+     "keys": 154,
+     "events": 163
+    },
+    "P0136": {
+     "final": "0e6392422649f114",
+     "history": "ef6e27a855d41d19",
+     "keys": 744,
+     "events": 843
+    },
+    "P0141": {
+     "final": "a06c9e610b3753a2",
+     "history": "4b318ea058610cd9",
+     "keys": 276,
+     "events": 308
+    },
+    "P0143": {
+     "final": "b41602a5498d96f8",
+     "history": "d3abde0205b64b7e",
+     "keys": 156,
+     "events": 168
+    },
+    "P0144": {
+     "final": "37cbb583011e3b8b",
+     "history": "318c85af9979964c",
+     "keys": 566,
+     "events": 623
+    },
+    "P0147": {
+     "final": "69991e6074f844b5",
+     "history": "fa99ff661a96862d",
+     "keys": 296,
+     "events": 323
+    },
+    "P0149": {
+     "final": "e633038c450de1d0",
+     "history": "2bef110220610d05",
+     "keys": 154,
+     "events": 163
+    },
+    "P0152": {
+     "final": "3d4d4f37f2801ccb",
+     "history": "2c08e1d99530c023",
+     "keys": 667,
+     "events": 728
+    },
+    "P0153": {
+     "final": "21888af5375731de",
+     "history": "c6ae2ed0861c52b4",
+     "keys": 308,
+     "events": 339
+    },
+    "P0154": {
+     "final": "f0d0fc1860768ebd",
+     "history": "c9d36e372d0fa070",
+     "keys": 3566,
+     "events": 4239
+    },
+    "P0157": {
+     "final": "13ec1e9f15517922",
+     "history": "1a91ee98206e2976",
+     "keys": 222,
+     "events": 249
+    },
+    "P0158": {
+     "final": "2ac8d5dcd3f2b13b",
+     "history": "69c666c60ef27c68",
+     "keys": 450,
+     "events": 502
+    },
+    "P0161": {
+     "final": "5f04f83891eedb9e",
+     "history": "18455c3aeca505a7",
+     "keys": 1646,
+     "events": 1879
+    },
+    "P0162": {
+     "final": "bfe4384494718b31",
+     "history": "60593488542eb47e",
+     "keys": 1130,
+     "events": 1248
+    },
+    "P0164": {
+     "final": "7b3948886c38145e",
+     "history": "bf2fd07aedca566e",
+     "keys": 240,
+     "events": 260
+    },
+    "P0166": {
+     "final": "da8485a9678a1b72",
+     "history": "a892144ce8c1efe7",
+     "keys": 299,
+     "events": 336
+    },
+    "P0170": {
+     "final": "88d5e5077478f055",
+     "history": "05060c5ade3eaa35",
+     "keys": 178,
+     "events": 189
+    },
+    "P0171": {
+     "final": "8169714f1acdfbdb",
+     "history": "02c7c57a133c358d",
+     "keys": 178,
+     "events": 189
+    },
+    "P0173": {
+     "final": "84a00186be3a406e",
+     "history": "2c64feb24d320b9e",
+     "keys": 252,
+     "events": 274
+    },
+    "P0175": {
+     "final": "a9fad4569b5cc4c6",
+     "history": "99ebed3d32dad59b",
+     "keys": 257,
+     "events": 281
+    },
+    "P0181": {
+     "final": "3ff01f952ad3e267",
+     "history": "8b1052b357947ab4",
+     "keys": 135,
+     "events": 143
+    },
+    "P0183": {
+     "final": "d0c369e0a473cfcd",
+     "history": "4c85b42cac52c67e",
+     "keys": 109,
+     "events": 116
+    },
+    "P0185": {
+     "final": "e36b8a43b1756946",
+     "history": "07a15a2692da8891",
+     "keys": 208,
+     "events": 222
+    },
+    "P0192": {
+     "final": "de3516c97ef26d15",
+     "history": "ec0a0a5628349d29",
+     "keys": 173,
+     "events": 183
+    },
+    "P0194": {
+     "final": "95e06a9d4bb2dd8c",
+     "history": "d6225b92e7d4997c",
+     "keys": 135,
+     "events": 143
+    },
+    "P0197": {
+     "final": "cf9eafeaa1f39cd8",
+     "history": "7b6ce889d1e6b2af",
+     "keys": 94,
+     "events": 103
+    },
+    "P0202": {
+     "final": "f29bb74ade72359e",
+     "history": "bf9518cad0ad86ad",
+     "keys": 429,
+     "events": 473
+    },
+    "P0203": {
+     "final": "eab0d72044d54a59",
+     "history": "da6e6f53eead3218",
+     "keys": 221,
+     "events": 243
+    },
+    "P0206": {
+     "final": "9b965950f97c56d9",
+     "history": "d8f6d3211e0d9a41",
+     "keys": 349,
+     "events": 381
+    },
+    "P0212": {
+     "final": "b5bf7cc37ae45d0d",
+     "history": "147998908715c863",
+     "keys": 1104,
+     "events": 1205
+    },
+    "P0213": {
+     "final": "21d68c31c7f7a78c",
+     "history": "0bc9361076737f62",
+     "keys": 4106,
+     "events": 4867
+    },
+    "P0215": {
+     "final": "fd8eedc500ce6d5f",
+     "history": "cb9acafcf8973db6",
+     "keys": 1074,
+     "events": 1170
+    },
+    "P0216": {
+     "final": "e5b243a90f56412c",
+     "history": "55c3548b904cbb9f",
+     "keys": 161,
+     "events": 170
+    },
+    "P0218": {
+     "final": "b6153146911dee08",
+     "history": "45b3785969d8ff8f",
+     "keys": 278,
+     "events": 312
+    },
+    "P0219": {
+     "final": "9332d53bb673ec65",
+     "history": "07a28c79441a66c9",
+     "keys": 97,
+     "events": 103
+    },
+    "P0229": {
+     "final": "b82426f75477f2f6",
+     "history": "ba40efce3c3cb0fa",
+     "keys": 275,
+     "events": 290
+    },
+    "P0232": {
+     "final": "40eff3b96f1f37f0",
+     "history": "3526f0e94df86ab5",
+     "keys": 151,
+     "events": 162
+    },
+    "P0235": {
+     "final": "155caa9d3f5d46c4",
+     "history": "576d353a4646ec2e",
+     "keys": 1630,
+     "events": 1911
+    },
+    "P0239": {
+     "final": "dfa8636150ad1d63",
+     "history": "5bbe35e0a5bae567",
+     "keys": 914,
+     "events": 996
+    },
+    "P0240": {
+     "final": "f3e5acf87bce77b7",
+     "history": "07d13ff99fff101b",
+     "keys": 258,
+     "events": 276
+    },
+    "P0242": {
+     "final": "402eb8e7cee2daf3",
+     "history": "4dc5cd56d0a4a638",
+     "keys": 3557,
+     "events": 4241
+    },
+    "P0245": {
+     "final": "d62ec4162f62ed37",
+     "history": "d61080daa6800210",
+     "keys": 321,
+     "events": 356
+    },
+    "P0246": {
+     "final": "e93bafd144f6fb54",
+     "history": "ff7c7cd0fb4e942a",
+     "keys": 1305,
+     "events": 1483
+    },
+    "P0247": {
+     "final": "15dc5394e9e5de38",
+     "history": "0cc0bebf1976075c",
+     "keys": 1083,
+     "events": 1214
+    },
+    "P0248": {
+     "final": "89bd16b3eed096da",
+     "history": "ae20eb0fa056789a",
+     "keys": 1020,
+     "events": 1136
+    },
+    "P0249": {
+     "final": "484f81a4ec81766d",
+     "history": "092c83d71d03593e",
+     "keys": 328,
+     "events": 360
+    },
+    "P0254": {
+     "final": "7fbf629ad3520f72",
+     "history": "c7f531885aa84237",
+     "keys": 765,
+     "events": 837
+    },
+    "P0256": {
+     "final": "055e6c865a57dae8",
+     "history": "bc3c1a6bfbaccec6",
+     "keys": 102,
+     "events": 109
+    },
+    "P0260": {
+     "final": "6930d02bf36882ca",
+     "history": "4bd12139c52dd3a0",
+     "keys": 420,
+     "events": 463
+    },
+    "P0262": {
+     "final": "e05a30b7db84a596",
+     "history": "80b7e1ec759a3ff9",
+     "keys": 1081,
+     "events": 1211
+    },
+    "P0267": {
+     "final": "993ec9a9f21026c7",
+     "history": "d7a5a9778ebbfdfa",
+     "keys": 382,
+     "events": 422
+    },
+    "P0270": {
+     "final": "f12d49b7e7c6916a",
+     "history": "990f133cbd2d8bca",
+     "keys": 183,
+     "events": 202
+    },
+    "P0273": {
+     "final": "6b4d6c249d2c04c6",
+     "history": "bf1d7d7b864412de",
+     "keys": 950,
+     "events": 1061
+    },
+    "P0276": {
+     "final": "10951c1c7c314059",
+     "history": "21036ed996fc0c8b",
+     "keys": 906,
+     "events": 1014
+    },
+    "P0278": {
+     "final": "f40ab4999daf7174",
+     "history": "015e8dd35f589d4b",
+     "keys": 869,
+     "events": 949
+    },
+    "P0279": {
+     "final": "aa1239b4b0d72a15",
+     "history": "b90139e1e8482434",
+     "keys": 717,
+     "events": 803
+    },
+    "P0280": {
+     "final": "7d84d71ff1bbc634",
+     "history": "243d6f5416f3f262",
+     "keys": 1030,
+     "events": 1119
+    },
+    "P0282": {
+     "final": "1eb1a93b3220225f",
+     "history": "3ff420d9cd2fdf1f",
+     "keys": 173,
+     "events": 183
+    },
+    "P0283": {
+     "final": "52141bda59c95f75",
+     "history": "c06233b5c962bae2",
+     "keys": 218,
+     "events": 230
+    },
+    "P0290": {
+     "final": "bb6fda677dc03bbc",
+     "history": "bf0214e2994a1d27",
+     "keys": 96,
+     "events": 103
+    },
+    "P0291": {
+     "final": "dc1d781f30423113",
+     "history": "b267a28da8af9bc6",
+     "keys": 142,
+     "events": 155
+    },
+    "P0298": {
+     "final": "fb7455b9e72f326f",
+     "history": "ec3927dac390ab7b",
+     "keys": 385,
+     "events": 423
+    },
+    "P0300": {
+     "final": "5d281abab80326f1",
+     "history": "e979333a781aa606",
+     "keys": 204,
+     "events": 222
+    },
+    "P0301": {
+     "final": "760952cab3f0d497",
+     "history": "29691172b660c9a6",
+     "keys": 154,
+     "events": 163
+    },
+    "P0304": {
+     "final": "a2b4dd0dcd5935b5",
+     "history": "76539a7182cec023",
+     "keys": 431,
+     "events": 486
+    },
+    "P0311": {
+     "final": "6f3c4ad208514d0e",
+     "history": "4fa35b09adcff32c",
+     "keys": 344,
+     "events": 376
+    },
+    "P0312": {
+     "final": "710fb68ae46cd5ef",
+     "history": "0b2f8c85357304d1",
+     "keys": 704,
+     "events": 786
+    },
+    "P0313": {
+     "final": "47406ce8114d38cd",
+     "history": "d0e38a96cacaf150",
+     "keys": 239,
+     "events": 263
+    },
+    "P0316": {
+     "final": "56210822fcb09912",
+     "history": "c40dc593c856660a",
+     "keys": 114,
+     "events": 128
+    },
+    "P0317": {
+     "final": "fe8297bc097299f9",
+     "history": "f6c4781f56071c32",
+     "keys": 1534,
+     "events": 1817
+    },
+    "P0319": {
+     "final": "4258e17a908f95f7",
+     "history": "e192b9cab4dcc142",
+     "keys": 2365,
+     "events": 2657
+    },
+    "P0322": {
+     "final": "1e311eaed0dab945",
+     "history": "27374995882c340f",
+     "keys": 888,
+     "events": 962
+    },
+    "P0323": {
+     "final": "44419fbe948a4c9a",
+     "history": "889fa17e02b43843",
+     "keys": 1037,
+     "events": 1133
+    },
+    "P0325": {
+     "final": "8bc36ac5935bb851",
+     "history": "9fb3d1432ed283d5",
+     "keys": 130,
+     "events": 137
+    },
+    "P0326": {
+     "final": "79887562c227ac44",
+     "history": "3407eed5413e12cc",
+     "keys": 1813,
+     "events": 2077
+    },
+    "P0327": {
+     "final": "0539013202417bb0",
+     "history": "5fa8230ce4192f74",
+     "keys": 154,
+     "events": 163
+    },
+    "P0328": {
+     "final": "ede0ba54379bfed6",
+     "history": "5dbe2b91902cc986",
+     "keys": 1590,
+     "events": 1775
+    },
+    "P0329": {
+     "final": "7dc9d2658db0ac6d",
+     "history": "834ee480680a9589",
+     "keys": 1131,
+     "events": 1277
+    },
+    "P0330": {
+     "final": "2828bb831e034dbb",
+     "history": "51c2787e9635f302",
+     "keys": 192,
+     "events": 203
+    },
+    "P0332": {
+     "final": "dd5d997eaabeb7a4",
+     "history": "ce01a3222b18a4e0",
+     "keys": 1580,
+     "events": 1734
+    },
+    "P0333": {
+     "final": "6cf6a23980e144f3",
+     "history": "8f3552a4b717797a",
+     "keys": 424,
+     "events": 454
+    },
+    "P0334": {
+     "final": "8fd81579ce591cfd",
+     "history": "03ae8fa20e43488f",
+     "keys": 1074,
+     "events": 1208
+    },
+    "P0339": {
+     "final": "eaf137c75c813fb0",
+     "history": "de131cf31d0a6883",
+     "keys": 857,
+     "events": 959
+    },
+    "P0342": {
+     "final": "4f7d671c8c0a8adb",
+     "history": "55208a0c1e97f0ca",
+     "keys": 3471,
+     "events": 3827
+    },
+    "P0343": {
+     "final": "40d0298b22cc564e",
+     "history": "9b10082121aa3533",
+     "keys": 171,
+     "events": 188
+    },
+    "P0345": {
+     "final": "60839a7f2c161882",
+     "history": "f438e7287212c2f1",
+     "keys": 377,
+     "events": 440
+    },
+    "P0346": {
+     "final": "4aac57e250fd1b59",
+     "history": "935cd85dc107d5b7",
+     "keys": 140,
+     "events": 149
+    },
+    "P0347": {
+     "final": "e32cd4efea2980e6",
+     "history": "254ce972b8c4a18e",
+     "keys": 253,
+     "events": 280
+    },
+    "P0349": {
+     "final": "3e3f36c1cf8fc876",
+     "history": "710cd3cde1da435a",
+     "keys": 2369,
+     "events": 2658
+    },
+    "P0350": {
+     "final": "9e80b730730ddf64",
+     "history": "e91a2d9ac1f6023d",
+     "keys": 192,
+     "events": 203
+    },
+    "P0351": {
+     "final": "eac26bf21222adb2",
+     "history": "b235b9c5b3d2f57d",
+     "keys": 1389,
+     "events": 1551
+    },
+    "P0354": {
+     "final": "ed2a5b8edd7de5a9",
+     "history": "e2530b85cef363f9",
+     "keys": 1057,
+     "events": 1193
+    },
+    "P0355": {
+     "final": "ea57eba066cbcc84",
+     "history": "d636b102517e6541",
+     "keys": 170,
+     "events": 183
+    },
+    "P0359": {
+     "final": "d9c172eb1b730102",
+     "history": "3f8eb0a4c48abcbf",
+     "keys": 237,
+     "events": 257
+    },
+    "P0363": {
+     "final": "41e1efd1dc2a400e",
+     "history": "174287e1b9319b45",
+     "keys": 238,
+     "events": 259
+    },
+    "P0365": {
+     "final": "b32df5c839a815e2",
+     "history": "f978faaa28381d27",
+     "keys": 118,
+     "events": 129
+    },
+    "P0368": {
+     "final": "74d5d231973e1f16",
+     "history": "06a2928558c2d427",
+     "keys": 3826,
+     "events": 4509
+    },
+    "P0369": {
+     "final": "8b22cd8065f257bc",
+     "history": "9959b7551616a5d7",
+     "keys": 132,
+     "events": 143
+    },
+    "P0370": {
+     "final": "0e80386c212d3b9a",
+     "history": "5fa5eaf29ee3247c",
+     "keys": 128,
+     "events": 142
+    },
+    "P0372": {
+     "final": "c28c6aa4f5458541",
+     "history": "0174ab10d743ec00",
+     "keys": 921,
+     "events": 1031
+    },
+    "P0375": {
+     "final": "43d2f167c931938a",
+     "history": "a04a71e3078214ec",
+     "keys": 165,
+     "events": 176
+    },
+    "P0376": {
+     "final": "6904be02ed7d88f1",
+     "history": "00835444fad1d76c",
+     "keys": 4015,
+     "events": 4459
+    },
+    "P0377": {
+     "final": "7b1ca61886048a5a",
+     "history": "40d35c4f8e27a136",
+     "keys": 3219,
+     "events": 3782
+    },
+    "P0378": {
+     "final": "6b74403252b58fee",
+     "history": "a944a730f7c5e937",
+     "keys": 119,
+     "events": 135
+    },
+    "P0379": {
+     "final": "9089710544455be1",
+     "history": "20aebfbbac6572b4",
+     "keys": 618,
+     "events": 692
+    },
+    "P0387": {
+     "final": "d7f228f0deafde3e",
+     "history": "5a909d32ebc9c246",
+     "keys": 931,
+     "events": 1017
+    },
+    "P0388": {
+     "final": "abf4277d25f5753e",
+     "history": "4067deb9e0499ba1",
+     "keys": 1641,
+     "events": 1916
+    },
+    "P0391": {
+     "final": "84dd67f6082e6704",
+     "history": "a155f7b055cf2f60",
+     "keys": 1604,
+     "events": 1850
+    },
+    "P0396": {
+     "final": "3359059aafe18870",
+     "history": "3b6b7706e9acf7d7",
+     "keys": 1753,
+     "events": 2083
+    },
+    "P0398": {
+     "final": "f0d52ec3e652b614",
+     "history": "339f7471d8534d50",
+     "keys": 836,
+     "events": 908
+    },
+    "P0404": {
+     "final": "b8bc6a6947379577",
+     "history": "dd0f91e888a6f06f",
+     "keys": 1008,
+     "events": 1144
+    },
+    "P0409": {
+     "final": "e7cd87af154c4f57",
+     "history": "7dc9b50b4f3d4dc8",
+     "keys": 1722,
+     "events": 1949
+    },
+    "P0410": {
+     "final": "641c0dfda0a12896",
+     "history": "498ac058cf61818d",
+     "keys": 1477,
+     "events": 1682
+    },
+    "P0417": {
+     "final": "c56a9c4db45e11ad",
+     "history": "baaf38ee8f039ddb",
+     "keys": 135,
+     "events": 143
+    },
+    "P0422": {
+     "final": "1c3d2913db6bff71",
+     "history": "cb7301df5cee2fc7",
+     "keys": 906,
+     "events": 1017
+    },
+    "P0425": {
+     "final": "d303058c24b52338",
+     "history": "f954da2ecb1628e9",
+     "keys": 706,
+     "events": 780
+    },
+    "P0427": {
+     "final": "c37705bb63ed58ce",
+     "history": "7c30e490c7b6073b",
+     "keys": 1229,
+     "events": 1354
+    },
+    "P0429": {
+     "final": "e9128624a4f5879e",
+     "history": "64f55e1e4c5c5d4d",
+     "keys": 294,
+     "events": 328
+    },
+    "P0431": {
+     "final": "4560ec85c96f1897",
+     "history": "8bd4d907939d39dd",
+     "keys": 3071,
+     "events": 3651
+    },
+    "P0433": {
+     "final": "869c91c02298e18f",
+     "history": "69a282d72a656a26",
+     "keys": 125,
+     "events": 136
+    },
+    "P0435": {
+     "final": "1ae7f4f7f5e01fec",
+     "history": "47b48d84f7805653",
+     "keys": 783,
+     "events": 858
+    },
+    "P0438": {
+     "final": "f5bfca1ce0789305",
+     "history": "7bf13ee58bd01506",
+     "keys": 135,
+     "events": 143
+    },
+    "P0442": {
+     "final": "5ed43d91e21ac090",
+     "history": "472749a0f5cb6c64",
+     "keys": 275,
+     "events": 290
+    },
+    "P0444": {
+     "final": "338595c370b65886",
+     "history": "c1046c2ca913c06e",
+     "keys": 1381,
+     "events": 1590
+    },
+    "P0446": {
+     "final": "3512357add8a27e5",
+     "history": "977ed7cfcd2d75c0",
+     "keys": 707,
+     "events": 778
+    },
+    "P0449": {
+     "final": "85cd0554bcd368bb",
+     "history": "90d0b574115c4584",
+     "keys": 1277,
+     "events": 1396
+    },
+    "P0454": {
+     "final": "21a4c449c085d6e6",
+     "history": "c67eca9af676958b",
+     "keys": 192,
+     "events": 203
+    },
+    "P0460": {
+     "final": "ecf6e15e9cd8d1d6",
+     "history": "ad43ebea7eb3cad7",
+     "keys": 317,
+     "events": 349
+    },
+    "P0462": {
+     "final": "030c4f4aa1765989",
+     "history": "87e7d1fa55010aba",
+     "keys": 192,
+     "events": 203
+    },
+    "P0466": {
+     "final": "5481a958690dbc06",
+     "history": "c7ee19f4c53bcb22",
+     "keys": 1182,
+     "events": 1303
+    },
+    "P0467": {
+     "final": "e571e9638e206f84",
+     "history": "d9e35de98314723c",
+     "keys": 173,
+     "events": 183
+    },
+    "P0472": {
+     "final": "ac553d8011a74319",
+     "history": "34644757d63518a3",
+     "keys": 1936,
+     "events": 2177
+    },
+    "P0475": {
+     "final": "f3da15c29fac28bb",
+     "history": "af60f5ab72b41d29",
+     "keys": 1712,
+     "events": 2036
+    },
+    "P0476": {
+     "final": "926d5507534b6037",
+     "history": "ebf31b57ad424731",
+     "keys": 323,
+     "events": 355
+    },
+    "P0477": {
+     "final": "5bc2fec85383b0ff",
+     "history": "cdd6d9b84d0d0ef1",
+     "keys": 232,
+     "events": 259
+    },
+    "P0479": {
+     "final": "2db0896afd9c2f40",
+     "history": "266871f96b7ceef7",
+     "keys": 956,
+     "events": 1047
+    },
+    "P0481": {
+     "final": "c3e7dfdaaf228263",
+     "history": "d39b276ccd852d16",
+     "keys": 160,
+     "events": 170
+    },
+    "P0483": {
+     "final": "ff6cc9414d3371f9",
+     "history": "2a3eceb7442edd6d",
+     "keys": 233,
+     "events": 255
+    },
+    "P0484": {
+     "final": "20f21b0a242be252",
+     "history": "a938d2f192da8353",
+     "keys": 3628,
+     "events": 4325
+    },
+    "P0486": {
+     "final": "2f0ff723ba64f752",
+     "history": "05cd8871d2bf9a2c",
+     "keys": 1092,
+     "events": 1194
+    },
+    "P0490": {
+     "final": "52b8ebea4e02e32f",
+     "history": "88e624596982c734",
+     "keys": 1126,
+     "events": 1265
+    },
+    "P0491": {
+     "final": "b918e2f8d467335b",
+     "history": "0cb079b5fd7ad849",
+     "keys": 165,
+     "events": 175
+    },
+    "P0495": {
+     "final": "193db8f4f90ea55e",
+     "history": "124aef9734c4d1a1",
+     "keys": 277,
+     "events": 312
+    },
+    "P0498": {
+     "final": "6e98dc82d45b22fa",
+     "history": "5b67c01c94e77417",
+     "keys": 154,
+     "events": 163
+    },
+    "P0500": {
+     "final": "d86cb814b84244d4",
+     "history": "fb664583ca729806",
+     "keys": 168,
+     "events": 177
+    }
+   },
+   "properties": {
+    "Delete": {
+     "final": "fd25ffa0a7392972",
+     "history": "c88ad7585bfac4f0",
+     "keys": 249
+    },
+    "Individual": {
+     "final": "0a4f5dfdc4e30319",
+     "history": "2f17742ae39376fd",
+     "keys": 561
+    },
+    "absRiseMet": {
+     "final": "2dadeb0ff3dbfa39",
+     "history": "2dadeb0ff3dbfa39",
+     "keys": 2798
+    },
+    "admittedAt": {
+     "final": "ab147c09aa1af0ee",
+     "history": "ab147c09aa1af0ee",
+     "keys": 200
+    },
+    "assessment": {
+     "final": "248c94d01f6e4f50",
+     "history": "248c94d01f6e4f50",
+     "keys": 3286
+    },
+    "availableAt": {
+     "final": "9c7c9f65c7210e4b",
+     "history": "9c7c9f65c7210e4b",
+     "keys": 14434
+    },
+    "baseline": {
+     "final": "cb0e5f6c6221e363",
+     "history": "cb0e5f6c6221e363",
+     "keys": 2812
+    },
+    "baselineImputed": {
+     "final": "511234e1c8c020fc",
+     "history": "511234e1c8c020fc",
+     "keys": 200
+    },
+    "baselineMin7d": {
+     "final": "04c724fb3781a857",
+     "history": "04c724fb3781a857",
+     "keys": 2812
+    },
+    "baselineObservation": {
+     "final": "2c212008fd419fab",
+     "history": "2c212008fd419fab",
+     "keys": 2812
+    },
+    "baselinePreAdmission": {
+     "final": "f7ff44bc1d8b8c42",
+     "history": "673ae0b8905c0eb0",
+     "keys": 111
+    },
+    "basis": {
+     "final": "e4159b7c548f4713",
+     "history": "2d333edde58b03e7",
+     "keys": 169
+    },
+    "caseBaseline": {
+     "final": "75659fa62e988348",
+     "history": "75659fa62e988348",
+     "keys": 91
+    },
+    "caseBaselineObservation": {
+     "final": "a9cf8fcbeb76990d",
+     "history": "a9cf8fcbeb76990d",
+     "keys": 91
+    },
+    "caseLabel": {
+     "final": "766642481d10c84d",
+     "history": "766642481d10c84d",
+     "keys": 104
+    },
+    "creatinineEvidence": {
+     "final": "6dbaca3eccd6ddc8",
+     "history": "6eae56f994d0d85c",
+     "keys": 104
+    },
+    "dischargedAt": {
+     "final": "f14906848b7ded99",
+     "history": "f14906848b7ded99",
+     "keys": 200
+    },
+    "drug": {
+     "final": "c0bb3f08e0632c60",
+     "history": "c0bb3f08e0632c60",
+     "keys": 72
+    },
+    "endedAt": {
+     "final": "09d746c05e20f31d",
+     "history": "09d746c05e20f31d",
+     "keys": 125
+    },
+    "episodeStatus": {
+     "final": "6a25a6e79fc0c36c",
+     "history": "0e13a2b6948ec9fd",
+     "keys": 104
+    },
+    "lastAbnormalAt": {
+     "final": "a044313ccb4c887a",
+     "history": "3a1956dd43ff04b9",
+     "keys": 104
+    },
+    "lastScrAt": {
+     "final": "9cce7ed628a859fd",
+     "history": "30bff478eb1f58e8",
+     "keys": 104
+    },
+    "lowerLimit": {
+     "final": "90f09b0de3e97b6e",
+     "history": "90f09b0de3e97b6e",
+     "keys": 104
+    },
+    "method": {
+     "final": "050e732ac678bbd4",
+     "history": "050e732ac678bbd4",
+     "keys": 3012
+    },
+    "missing": {
+     "final": "3b3e6b35fbae55a6",
+     "history": "971503baf697f09e",
+     "keys": 5801
+    },
+    "n48h": {
+     "final": "b557311ab605503e",
+     "history": "b557311ab605503e",
+     "keys": 3286
+    },
+    "n7d": {
+     "final": "11c02bae095c8bc7",
+     "history": "11c02bae095c8bc7",
+     "keys": 3286
+    },
+    "nephrotoxicActive": {
+     "final": "cc5a63435cc1d7cc",
+     "history": "0401f8193fee08c7",
+     "keys": 31
+    },
+    "observedAt": {
+     "final": "c02679b816bad32b",
+     "history": "c02679b816bad32b",
+     "keys": 14309
+    },
+    "onsetAt": {
+     "final": "99f897bc89a2c37c",
+     "history": "99f897bc89a2c37c",
+     "keys": 104
+    },
+    "onsetBoundObservation": {
+     "final": "4d944cbc3ba73ac8",
+     "history": "4d944cbc3ba73ac8",
+     "keys": 104
+    },
+    "onsetIntervention": {
+     "final": "84a71f1c9abc5e12",
+     "history": "84a71f1c9abc5e12",
+     "keys": 12
+    },
+    "onsetNotBefore": {
+     "final": "a236795ae568fa54",
+     "history": "a236795ae568fa54",
+     "keys": 104
+    },
+    "onsetObservation": {
+     "final": "536387829ca2d25d",
+     "history": "536387829ca2d25d",
+     "keys": 104
+    },
+    "onsetScrObservation": {
+     "final": "578f2301ae0dab52",
+     "history": "578f2301ae0dab52",
+     "keys": 91
+    },
+    "onsetUoObservation": {
+     "final": "c2d9774b66b7d22e",
+     "history": "c2d9774b66b7d22e",
+     "keys": 49
+    },
+    "openCase": {
+     "final": "14e6960a95b59659",
+     "history": "14e6960a95b59659",
+     "keys": 104
+    },
+    "patient": {
+     "final": "67bc217856265488",
+     "history": "67bc217856265488",
+     "keys": 14538
+    },
+    "priorMin48h": {
+     "final": "68742be61554357f",
+     "history": "68742be61554357f",
+     "keys": 2798
+    },
+    "priorMinObservation": {
+     "final": "47039aeaf0e30a5c",
+     "history": "47039aeaf0e30a5c",
+     "keys": 2798
+    },
+    "ratio": {
+     "final": "516559ff53a99c8f",
+     "history": "516559ff53a99c8f",
+     "keys": 2812
+    },
+    "recMeasureWeight": {
+     "final": "31ccbcad417c3453",
+     "history": "31ccbcad417c3453",
+     "keys": 104
+    },
+    "recRRTEvaluation": {
+     "final": "c465e96f0f1face8",
+     "history": "6dbb461f582b2b6f",
+     "keys": 104
+    },
+    "recRepeatScr": {
+     "final": "b8a5b2732ec41bb4",
+     "history": "c5df6dd130467937",
+     "keys": 104
+    },
+    "recReviewNephrotoxics": {
+     "final": "a842871e6a2d862b",
+     "history": "41f5a6312ae61eef",
+     "keys": 104
+    },
+    "recognitionDelay": {
+     "final": "4fd437829c3c9b0d",
+     "history": "29aad1313089f7ec",
+     "keys": 169
+    },
+    "recognizedAt": {
+     "final": "52cae1ecb0c59922",
+     "history": "48608f38776af928",
+     "keys": 169
+    },
+    "recoveryFrom": {
+     "final": "57179c25df309ba0",
+     "history": "4d61857bc67c3c40",
+     "keys": 88
+    },
+    "resolvedAt": {
+     "final": "f297b55477d9fc9c",
+     "history": "f297b55477d9fc9c",
+     "keys": 84
+    },
+    "rise48h": {
+     "final": "829d521cd9666951",
+     "history": "829d521cd9666951",
+     "keys": 2798
+    },
+    "rrtEvidence": {
+     "final": "da0862dedf745cc3",
+     "history": "52fc64ba0e3d7aea",
+     "keys": 12
+    },
+    "setting": {
+     "final": "3c0205b028c19ba0",
+     "history": "3c0205b028c19ba0",
+     "keys": 3286
+    },
+    "sourceRef": {
+     "final": "e5bedbb94687f61c",
+     "history": "e5bedbb94687f61c",
+     "keys": 14434
+    },
+    "stage": {
+     "final": "b3bedde5bf2f7067",
+     "history": "18e5f442c28e2d29",
+     "keys": 104
+    },
+    "stageObservedAt": {
+     "final": "b7a51f150d186b6d",
+     "history": "e1d44696aab0818f",
+     "keys": 169
+    },
+    "stageScr": {
+     "final": "0cd20252a77af89a",
+     "history": "0cd20252a77af89a",
+     "keys": 2812
+    },
+    "stageUo": {
+     "final": "1895b3dff0bd42cf",
+     "history": "1895b3dff0bd42cf",
+     "keys": 5481
+    },
+    "startedAt": {
+     "final": "472df11f9ceb4424",
+     "history": "472df11f9ceb4424",
+     "keys": 125
+    },
+    "uo12h": {
+     "final": "8c5de85249ce5940",
+     "history": "8c5de85249ce5940",
+     "keys": 3006
+    },
+    "uo24h": {
+     "final": "ac77370037089ba4",
+     "history": "ac77370037089ba4",
+     "keys": 959
+    },
+    "uo6h": {
+     "final": "b0d481594cb1533f",
+     "history": "b0d481594cb1533f",
+     "keys": 5481
+    },
+    "uoEvidence": {
+     "final": "2a7d26db24e31ae0",
+     "history": "fb17a37ea3da06b7",
+     "keys": 49
+    },
+    "uoFrozen": {
+     "final": "9983ebbe4aec8fcf",
+     "history": "9983ebbe4aec8fcf",
+     "keys": 10794
+    },
+    "value": {
+     "final": "9857d49d40394d06",
+     "history": "9857d49d40394d06",
+     "keys": 14309
+    },
+    "weightKg": {
+     "final": "a2698ba906900757",
+     "history": "a2698ba906900757",
+     "keys": 9395
+    },
+    "weightObservation": {
+     "final": "a89f8af6cc2c1b7c",
+     "history": "a89f8af6cc2c1b7c",
+     "keys": 9395
+    }
+   }
+  }
+ }
+}

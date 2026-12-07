@@ -1,0 +1,31 @@
+# System and environments
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+node_modules/
+
+# MIMIC-IV demo source data and the adapter stream: downloaded from PhysioNet and built by adapter/mimic_demo.py
+/data/
+
+# Run results: reproduced by the replayer
+/out/
+bench/out/**
+!bench/out/*/
+!bench/out/*/timing.json
+!bench/out/*/fingerprint.json
+
+# Generated datasets and generator reviews: reproduced by generator/ with the same seed
+generator/out/
+generator/review/
+
+# Local database and mimic-code comparison results: built by reference/mimic_code/build.py and compare.py
+reference/mimic_code/*.duckdb
+reference/mimic_code/out/
+
+# Output of the baseline Sepsis-3 implementation: built by reference/sepsis (python -m reference.sepsis)
+reference/sepsis/out*/
+
+# Private materials: Russian originals of the documents, article drafts, source texts. Not published.
+/private/

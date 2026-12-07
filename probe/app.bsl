@@ -1,0 +1,547 @@
+# =====================================================================
+# AKI Course PoC — эскиз приложения (BSL Kernel v6.1). Не проверен на стенде.
+# Таблица узлов (метод BSL, разд. 11): узел — актор — на чём фиксируется — факты условия
+#   Observation (рождение)        feed     —                 —
+#   value                          feed     наблюдение        observedAt и availableAt заданы
+#   priorMin48h … stageScr         engine   наблюдение        история креатинина пациента
+#   openCase (BSL-пакет)           engine   наблюдение        stageScr ≥ 1, нет открытого случая
+#   AKICase.evidence, stage …      engine   случай            наблюдения в окне случая
+#   resolvedAt                     engine   случай            серия нормальных значений + горизонт по часам
+#   Sim Clock.now                  clock    часы              монотонность
+#   RuleSource.acceptedBy          expert   источник правила  —
+# =====================================================================
+
+# ---------- Концепты ----------
+Concept: Individual: Patient
+Concept: Individual: Observation
+Concept: Individual: Intervention
+Concept: Individual: AKICase
+Concept: Individual: Clock
+Concept: Individual: Settings
+Concept: Individual: RuleSource
+Concept: Individual: Conclusion
+
+# ---------- Акторы и роли ----------
+Actor: Individual: feed
+Actor: Individual: clock
+Actor: Individual: expert
+Actor: Individual: kdigoref
+
+Role: Individual: dataFeed
+Role: Individual: timekeeper
+Role: Individual: clinicalExpert
+Role: Individual: reference
+
+Organization: Model: OrganizationModel
+: Role: dataFeed
+:: Multiple: 1
+:: Permission: supervisor
+: Role: timekeeper
+:: Permission: supervisor
+: Role: clinicalExpert
+:: Multiple: 1
+:: Permission: supervisor
+: Role: reference
+:: Multiple: 1
+:: Permission: supervisor
+
+Organization: Individual: ThisOrganization
+: Model: OrganizationModel
+: dataFeed: feed
+: timekeeper: clock
+: clinicalExpert: expert
+: reference: kdigoref
+
+# ---------- Свойства (глобально) ----------
+Relation: Individual: patient
+: Range: Patient
+
+Attribute: Individual: value
+: DataType: Numeric
+
+Attribute: Individual: observedAt
+: DataType: DateTime
+
+Attribute: Individual: availableAt
+: DataType: DateTime
+
+Attribute: Individual: startedAt
+: DataType: DateTime
+
+Attribute: Individual: endedAt
+: DataType: DateTime
+
+Attribute: Individual: admittedAt
+: DataType: DateTime
+
+Attribute: Individual: dischargedAt
+: DataType: DateTime
+
+Attribute: Individual: now
+: DataType: DateTime
+
+Attribute: Individual: sourceRef
+: DataType: String
+
+Attribute: Individual: drug
+: DataType: String
+
+Attribute: Individual: setting
+: DataType: EnumType
+: AttributeValue: outpatient
+: AttributeValue: inpatient
+
+# параметры
+Attribute: Individual: absRise
+: DataType: Numeric
+Attribute: Individual: ratio1
+: DataType: Numeric
+Attribute: Individual: ratio2
+: DataType: Numeric
+Attribute: Individual: ratio3
+: DataType: Numeric
+Attribute: Individual: scrAbs3
+: DataType: Numeric
+Attribute: Individual: window48h
+: DataType: Duration
+Attribute: Individual: window7d
+: DataType: Duration
+Attribute: Individual: lookbackBaseline
+: DataType: Duration
+Attribute: Individual: uoWindow1
+: DataType: Duration
+Attribute: Individual: uoWindow2
+: DataType: Duration
+Attribute: Individual: uoWindow3
+: DataType: Duration
+Attribute: Individual: uoThreshold1
+: DataType: Numeric
+Attribute: Individual: uoThreshold3
+: DataType: Numeric
+Attribute: Individual: resolutionFactor
+: DataType: Numeric
+Attribute: Individual: resolutionHold
+: DataType: Duration
+Attribute: Individual: baselinePolicy
+: DataType: EnumType
+: AttributeValue: min7d
+: AttributeValue: preAdmissionFirst
+: AttributeValue: withImputed
+
+# производные факты наблюдений
+Attribute: Individual: priorMin48h
+: DataType: Numeric
+Attribute: Individual: rise48h
+: DataType: Numeric
+Attribute: Individual: absRiseMet
+: DataType: Boolean
+Attribute: Individual: baselineMin7d
+: DataType: Numeric
+Attribute: Individual: baselinePreAdmission
+: DataType: Numeric
+Attribute: Individual: baselineImputed
+: DataType: Numeric
+Attribute: Individual: baseline
+: DataType: Numeric
+Attribute: Individual: method
+: DataType: EnumType
+: AttributeValue: min7d
+: AttributeValue: preAdmission
+: AttributeValue: imputed
+: AttributeValue: MDRD75
+Attribute: Individual: ratio
+: DataType: Numeric
+Attribute: Individual: assessment
+: DataType: EnumType
+: AttributeValue: complete
+: AttributeValue: partial
+: AttributeValue: notAssessable
+Attribute: Individual: missing
+: DataType: EnumType
+: AttributeValue: baseline
+: AttributeValue: prior48h
+: AttributeValue: weight
+: AttributeValue: uoWindow
+: Multiple: 1
+Attribute: Individual: stageScr
+: DataType: Integer
+Attribute: Individual: weightKg
+: DataType: Numeric
+Attribute: Individual: uo6h
+: DataType: Numeric
+Attribute: Individual: uo12h
+: DataType: Numeric
+Attribute: Individual: uo24h
+: DataType: Numeric
+Attribute: Individual: stageUo
+: DataType: Integer
+Attribute: Individual: patientLabel
+: DataType: String
+Attribute: Individual: caseLabel
+: DataType: String
+Attribute: Individual: openCase
+: DataType: BSL
+Attribute: Individual: error
+: DataType: String
+
+# случай
+Relation: Individual: onsetObservation
+: Range: Observation
+Relation: Individual: creatinineEvidence
+: Range: Observation
+: Multiple: 1
+Relation: Individual: uoEvidence
+: Range: Observation
+: Multiple: 1
+Relation: Individual: rrtEvidence
+: Range: Intervention
+: Multiple: 1
+Relation: Individual: nephrotoxicActive
+: Range: Intervention
+: Multiple: 1
+Attribute: Individual: lowerLimit
+: DataType: DateTime
+Attribute: Individual: onsetAt
+: DataType: DateTime
+Attribute: Individual: onsetNotBefore
+: DataType: DateTime
+Attribute: Individual: caseBaseline
+: DataType: Numeric
+Attribute: Individual: stage
+: DataType: Integer
+Attribute: Individual: basis
+: DataType: EnumType
+: AttributeValue: observed
+: AttributeValue: inferred
+: AttributeValue: default
+Attribute: Individual: stageObservedAt
+: DataType: DateTime
+Attribute: Individual: recognizedAt
+: DataType: DateTime
+Attribute: Individual: recognitionDelay
+: DataType: Duration
+Attribute: Individual: lastAbnormalAt
+: DataType: DateTime
+Attribute: Individual: recoveryFrom
+: DataType: DateTime
+Attribute: Individual: resolvedAt
+: DataType: DateTime
+Attribute: Individual: lastScrAt
+: DataType: DateTime
+Attribute: Individual: recRepeatScr
+: DataType: Boolean
+Attribute: Individual: recReviewNephrotoxics
+: DataType: Boolean
+Attribute: Individual: recRRTEvaluation
+: DataType: Boolean
+Attribute: Individual: recMeasureWeight
+: DataType: Boolean
+Attribute: Individual: episodeStatus
+: DataType: EnumType
+: AttributeValue: open
+: AttributeValue: resolved
+
+# источники правил и заключения
+Attribute: Individual: ruleRef
+: DataType: String
+Attribute: Individual: guideline
+: DataType: String
+Attribute: Individual: section
+: DataType: String
+Attribute: Individual: rationale
+: DataType: Text
+Attribute: Individual: ruleVersion
+: DataType: Integer
+Act: Individual: acceptedBy
+: Range: Actor
+Attribute: Individual: conclusionKind
+: DataType: EnumType
+: AttributeValue: akiStage
+: AttributeValue: caseStart
+: AttributeValue: caseEnd
+Attribute: Individual: documentedAt
+: DataType: DateTime
+
+# ---------- Слой 0: параметры и часы ----------
+Settings: Model: Model AKI Settings
+: Permission: clinicalExpert
+: Condition: Count($($Model == "Model AKI Settings")) == 0
+: Attribute: absRise
+:: Permission: clinicalExpert
+: Attribute: ratio1
+:: Permission: clinicalExpert
+: Attribute: ratio2
+:: Permission: clinicalExpert
+: Attribute: ratio3
+:: Permission: clinicalExpert
+: Attribute: scrAbs3
+:: Permission: clinicalExpert
+: Attribute: window48h
+:: Permission: clinicalExpert
+: Attribute: window7d
+:: Permission: clinicalExpert
+: Attribute: lookbackBaseline
+:: Permission: clinicalExpert
+: Attribute: uoWindow1
+:: Permission: clinicalExpert
+: Attribute: uoWindow2
+:: Permission: clinicalExpert
+: Attribute: uoWindow3
+:: Permission: clinicalExpert
+: Attribute: uoThreshold1
+:: Permission: clinicalExpert
+: Attribute: uoThreshold3
+:: Permission: clinicalExpert
+: Attribute: resolutionFactor
+:: Permission: clinicalExpert
+: Attribute: resolutionHold
+:: Permission: clinicalExpert
+: Attribute: baselinePolicy
+:: Permission: clinicalExpert
+
+Clock: Model: Model Clock
+: Permission: timekeeper
+: Condition: Count($($Model == "Model Clock")) == 0
+: Attribute: now
+:: Permission: timekeeper
+:: ValueCondition: IsUndefined($$.now) || $Input > $$.now
+
+# ---------- Пациент ----------
+Patient: Model: Model Patient
+: Permission: dataFeed
+: Attribute: admittedAt
+:: Permission: dataFeed
+:: Immutable: 1
+: Attribute: dischargedAt
+:: Permission: dataFeed
+: Attribute: baselineImputed
+:: Permission: dataFeed
+:: Attribute: method
+::: Permission: dataFeed
+: Attribute: baselinePreAdmission
+:: SetValue: Avg($($Model == "Model Creatinine", patient == $CurrentIndividual, setting == "outpatient", observedAt < $.admittedAt, DateDiff($.admittedAt, $It.observedAt) <= @("AKI Settings").lookbackBaseline, DateDiff($.admittedAt, $It.observedAt) >= @("AKI Settings").window7d).value)
+: Attribute: weightKg
+:: SetValue: $(Last(OrderBy($($Model == "Model Weight", patient == $CurrentIndividual), $It.observedAt))).value
+
+# ---------- Слой 1: креатинин ----------
+Observation: Model: Model Creatinine
+: Permission: dataFeed
+: Relation: patient
+:: Permission: dataFeed
+:: Immutable: 1
+: Attribute: observedAt
+:: Permission: dataFeed
+:: Immutable: 1
+: Attribute: availableAt
+:: Permission: dataFeed
+:: Immutable: 1
+:: ValueCondition: $Input >= $$.observedAt
+: Attribute: setting
+:: Permission: dataFeed
+: Attribute: sourceRef
+:: Permission: dataFeed
+: Attribute: value
+:: Permission: dataFeed
+:: Immutable: 1
+:: Condition: IsDefined($$.observedAt) && IsDefined($$.availableAt)
+# KDIGO: прирост ≥ 0,3 мг/дл за 48 ч
+: Attribute: priorMin48h
+:: SetValue: MinOf($($Model == "Model Creatinine", patient == $.patient, observedAt < $.observedAt, DateDiff($.observedAt, $It.observedAt) <= @("AKI Settings").window48h).value)
+: Attribute: rise48h
+:: SetValue: $$.value - $$.priorMin48h
+: Attribute: absRiseMet
+:: SetValue: $$.rise48h >= @("AKI Settings").absRise
+# KDIGO: рост ≥ 1,5 раза к исходному уровню за 7 дней; С6 — несколько методов
+: Attribute: baselineMin7d
+:: SetValue: MinOf($($Model == "Model Creatinine", patient == $.patient, observedAt < $.observedAt, DateDiff($.observedAt, $It.observedAt) <= @("AKI Settings").window7d).value)
+: Attribute: baseline
+:: SetValue: @("AKI Settings").baselinePolicy == "min7d" ? $$.baselineMin7d : @("AKI Settings").baselinePolicy == "preAdmissionFirst" ? Coalesce(@@.patient.baselinePreAdmission, $$.baselineMin7d) : Coalesce(@@.patient.baselinePreAdmission, $$.baselineMin7d, @@.patient.baselineImputed)
+:: Attribute: method
+::: SetValue: (@("AKI Settings").baselinePolicy != "min7d" && IsDefined(@@.patient.baselinePreAdmission)) ? "preAdmission" : IsDefined($$.baselineMin7d) ? "min7d" : IsDefined($$.baseline) ? "imputed" : undefined
+: Attribute: ratio
+:: SetValue: $$.value / $$.baseline
+# Г5: «неизвестно» ≠ «отрицательно»
+: Attribute: assessment
+:: SetValue: (IsDefined($$.ratio) && IsDefined($$.absRiseMet)) ? "complete" : (IsDefined($$.ratio) || IsDefined($$.absRiseMet)) ? "partial" : "notAssessable"
+: Attribute: missing
+:: SetValue: Map(["baseline", "prior48h"], (($It == "baseline" && IsUndefined($$.baseline)) || ($It == "prior48h" && IsUndefined($$.priorMin48h))) ? $It : undefined)
+: Attribute: stageScr
+:: SetValue: (IsUndefined($$.ratio) && IsUndefined($$.absRiseMet)) ? undefined : (Coalesce($$.ratio, 0) >= @("AKI Settings").ratio3 || ($$.value >= @("AKI Settings").scrAbs3 && ($$$.absRiseMet == true || Coalesce($$.ratio, 0) >= @("AKI Settings").ratio1))) ? 3 : Coalesce($$.ratio, 0) >= @("AKI Settings").ratio2 ? 2 : (Coalesce($$.ratio, 0) >= @("AKI Settings").ratio1 || $$$.absRiseMet == true) ? 1 : 0
+# ---------- Слой 2: рождение случая ----------
+: Attribute: patientLabel
+:: SetValue: @.patient.$Value
+: Attribute: caseLabel
+:: Condition: Count($($Base == "AKICase", patient == $.patient, IsUndefined($$It.resolvedAt) == true)) == 0
+:: SetValue: Concat("AKI ", $.patientLabel, " N", ToString(Count($($Base == "AKICase", patient == $.patient)) + 1))
+: Attribute: openCase
+:: Condition: $$.stageScr >= 1 && Count($($Base == "AKICase", patient == $.patient, IsUndefined($$It.resolvedAt) == true)) == 0
+:: Attribute: error
+:: SetValue:
+    AKICase: Individual: $.caseLabel
+    : Model: Model AKICase
+    : patient: $.patientLabel
+
+# ---------- Слой 1: диурез и масса тела ----------
+Observation: Model: Model Weight
+: Permission: dataFeed
+: Relation: patient
+:: Permission: dataFeed
+:: Immutable: 1
+: Attribute: observedAt
+:: Permission: dataFeed
+:: Immutable: 1
+: Attribute: availableAt
+:: Permission: dataFeed
+:: Immutable: 1
+: Attribute: sourceRef
+:: Permission: dataFeed
+: Attribute: value
+:: Permission: dataFeed
+:: Condition: IsDefined($$.observedAt) && IsDefined($$.availableAt)
+
+Observation: Model: Model UrineOutput
+: Permission: dataFeed
+: Relation: patient
+:: Permission: dataFeed
+:: Immutable: 1
+: Attribute: observedAt
+:: Permission: dataFeed
+:: Immutable: 1
+: Attribute: availableAt
+:: Permission: dataFeed
+:: Immutable: 1
+: Attribute: sourceRef
+:: Permission: dataFeed
+: Attribute: value
+:: Permission: dataFeed
+:: Condition: IsDefined($$.observedAt) && IsDefined($$.availableAt)
+: Attribute: weightKg
+:: SetValue: @@.patient.weightKg
+# KDIGO: < 0,5 мл/кг/ч за 6 / 12 ч, < 0,3 мл/кг/ч за 24 ч; окно считается, только если заполнено
+: Attribute: uo6h
+:: SetValue: Count($($Model == "Model UrineOutput", patient == $.patient, observedAt <= $.observedAt, DateDiff($.observedAt, $It.observedAt) < @("AKI Settings").uoWindow1)) >= @("AKI Settings").uoWindow1 / 3600 ? Sum($($Model == "Model UrineOutput", patient == $.patient, observedAt <= $.observedAt, DateDiff($.observedAt, $It.observedAt) < @("AKI Settings").uoWindow1).value) / ($$.weightKg * @("AKI Settings").uoWindow1 / 3600) : undefined
+: Attribute: uo12h
+:: SetValue: Count($($Model == "Model UrineOutput", patient == $.patient, observedAt <= $.observedAt, DateDiff($.observedAt, $It.observedAt) < @("AKI Settings").uoWindow2)) >= @("AKI Settings").uoWindow2 / 3600 ? Sum($($Model == "Model UrineOutput", patient == $.patient, observedAt <= $.observedAt, DateDiff($.observedAt, $It.observedAt) < @("AKI Settings").uoWindow2).value) / ($$.weightKg * @("AKI Settings").uoWindow2 / 3600) : undefined
+: Attribute: uo24h
+:: SetValue: Count($($Model == "Model UrineOutput", patient == $.patient, observedAt <= $.observedAt, DateDiff($.observedAt, $It.observedAt) < @("AKI Settings").uoWindow3)) >= @("AKI Settings").uoWindow3 / 3600 ? Sum($($Model == "Model UrineOutput", patient == $.patient, observedAt <= $.observedAt, DateDiff($.observedAt, $It.observedAt) < @("AKI Settings").uoWindow3).value) / ($$.weightKg * @("AKI Settings").uoWindow3 / 3600) : undefined
+: Attribute: missing
+:: SetValue: Map(["weight", "uoWindow"], (($It == "weight" && IsUndefined($$.weightKg)) || ($It == "uoWindow" && IsDefined($$.weightKg) && IsUndefined($$.uo6h))) ? $It : undefined)
+: Attribute: stageUo
+:: SetValue: IsUndefined($$.uo6h) ? undefined : Coalesce($$.uo24h, 1) < @("AKI Settings").uoThreshold3 ? 3 : Coalesce($$.uo12h, 1) < @("AKI Settings").uoThreshold1 ? 2 : $$.uo6h < @("AKI Settings").uoThreshold1 ? 1 : 0
+
+# ---------- Вмешательства ----------
+Intervention: Model: Model RRT
+: Permission: dataFeed
+: Relation: patient
+:: Permission: dataFeed
+:: Immutable: 1
+: Attribute: startedAt
+:: Permission: dataFeed
+: Attribute: endedAt
+:: Permission: dataFeed
+: Attribute: availableAt
+:: Permission: dataFeed
+: Attribute: sourceRef
+:: Permission: dataFeed
+
+Intervention: Model: Model Nephrotoxic
+: Permission: dataFeed
+: Relation: patient
+:: Permission: dataFeed
+:: Immutable: 1
+: Attribute: drug
+:: Permission: dataFeed
+: Attribute: startedAt
+:: Permission: dataFeed
+: Attribute: endedAt
+:: Permission: dataFeed
+: Attribute: availableAt
+:: Permission: dataFeed
+: Attribute: sourceRef
+:: Permission: dataFeed
+
+# ---------- Слой 3: случай ----------
+AKICase: Model: Model AKICase
+: Relation: patient
+:: Immutable: 1
+# граница слева: конец предыдущего эпизода или поступление; вычисляется один раз
+: Attribute: lowerLimit
+:: SetValue: Coalesce(Last(OrderBy($($Base == "AKICase", patient == $.patient, IsDefined($$It.resolvedAt) == true).resolvedAt, $It)), @.patient.admittedAt)
+:: Immutable: 1
+# начало: первый положительный результат после границы (пересматривается при поздних результатах)
+: Relation: onsetObservation
+:: SetValue: First(OrderBy($($Model == "Model Creatinine", patient == $.patient, observedAt > $.lowerLimit, stageScr >= 1), $It.observedAt))
+: Attribute: onsetAt
+:: SetValue: @.onsetObservation.observedAt
+: Attribute: onsetNotBefore
+:: SetValue: Last(OrderBy($($Model == "Model Creatinine", patient == $.patient, observedAt > $.lowerLimit, observedAt < $.onsetAt, stageScr == 0).observedAt, $It))
+: Attribute: caseBaseline
+:: SetValue: @.onsetObservation.baseline
+:: Immutable: 1
+# Г1: отнесение
+: Relation: creatinineEvidence
+:: SetValue: $($Model == "Model Creatinine", patient == $.patient, observedAt >= Coalesce($$.onsetNotBefore, $.onsetAt), IsUndefined($$.resolvedAt) == true || observedAt <= $$.resolvedAt)
+: Relation: uoEvidence
+:: SetValue: $($Model == "Model UrineOutput", patient == $.patient, observedAt >= Coalesce($$.onsetNotBefore, $.onsetAt), IsUndefined($$.resolvedAt) == true || observedAt <= $$.resolvedAt)
+: Relation: rrtEvidence
+:: SetValue: $($Model == "Model RRT", patient == $.patient, startedAt >= $.lowerLimit)
+# Г2: стадия; каждое новое значение — переход с основаниями
+: Attribute: stage
+:: SetValue: Max(Max(Coalesce(MaxOf(Map(@.creatinineEvidence, $$It.stageScr)), 0), Coalesce(MaxOf(Map(@.uoEvidence, $$It.stageUo)), 0)), Count($.rrtEvidence) > 0 ? 3 : 0)
+:: Attribute: basis
+::: SetValue: Count($.rrtEvidence) > 0 ? "observed" : Contains(Map(@.creatinineEvidence, $$It.baseline.method), "imputed") ? "default" : "inferred"
+::: Immutable: 1
+:: Attribute: stageObservedAt
+::: SetValue: First(OrderBy(Map(Filter(@.creatinineEvidence, $$It.stageScr == $.stage), $It.observedAt), $It))
+::: Immutable: 1
+:: Attribute: recognizedAt
+::: SetValue: @("Sim Clock").now
+::: Immutable: 1
+:: Attribute: recognitionDelay
+::: SetValue: DateDiff($.stage.recognizedAt, $.stage.stageObservedAt)
+::: Immutable: 1
+# С7: конец случая — серия нормальных значений, удержанная горизонт по часам, без ЗПТ
+: Attribute: lastAbnormalAt
+:: SetValue: Last(OrderBy(Map(Filter(@.creatinineEvidence, $It.value > @("AKI Settings").resolutionFactor * $.caseBaseline), $It.observedAt), $It))
+: Attribute: recoveryFrom
+:: SetValue: First(OrderBy(Map(Filter(@.creatinineEvidence, $It.observedAt > $.lastAbnormalAt), $It.observedAt), $It))
+: Attribute: resolvedAt
+:: Condition: IsDefined($$.recoveryFrom) && DateDiff(@("Sim Clock").now, $$.recoveryFrom) >= @("AKI Settings").resolutionHold && Count(Filter(@.rrtEvidence, IsUndefined($$It.endedAt) || $$It.endedAt > $.recoveryFrom)) == 0
+:: SetValue: $.recoveryFrom
+:: Immutable: 1
+# Г3, С4: рекомендации — производные факты; отсутствие — только с горизонтом по часам
+: Attribute: lastScrAt
+:: SetValue: Last(OrderBy(Map(@.creatinineEvidence, $It.observedAt), $It))
+: Relation: nephrotoxicActive
+:: SetValue: $($Model == "Model Nephrotoxic", patient == $.patient, startedAt <= @("Sim Clock").now, IsUndefined($$It.endedAt) == true || endedAt > @("Sim Clock").now)
+: Attribute: recRepeatScr
+:: SetValue: IsUndefined($$.resolvedAt) && DateDiff(@("Sim Clock").now, $$.lastScrAt) > @("AKI Settings").window48h
+: Attribute: recReviewNephrotoxics
+:: SetValue: $$.stage >= 1 && Count($.nephrotoxicActive) > 0
+: Attribute: recRRTEvaluation
+:: SetValue: $$.stage == 3 && Count($.rrtEvidence) == 0
+: Attribute: recMeasureWeight
+:: SetValue: IsUndefined(@@.patient.weightKg)
+# R7: проекция для списков, никем не читается
+: Attribute: episodeStatus
+:: SetValue: IsDefined($$.resolvedAt) ? "resolved" : "open"
+
+# ---------- Слой 4: источники правил ----------
+RuleSource: Model: Model RuleSource
+: Attribute: ruleRef
+:: Immutable: 1
+: Attribute: guideline
+: Attribute: section
+: Attribute: rationale
+: Attribute: ruleVersion
+: Act: acceptedBy
+:: Permission: clinicalExpert
+
+# ---------- Слой 5: эталон и разметка (подаются только после прогона) ----------
+Conclusion: Model: Model Conclusion
+: Permission: reference
+: Permission: clinicalExpert
+: Relation: patient
+: Attribute: conclusionKind
+: Attribute: value
+: Attribute: documentedAt

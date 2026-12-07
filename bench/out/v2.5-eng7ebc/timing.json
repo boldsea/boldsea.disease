@@ -1,0 +1,71 @@
+{
+ "label": "v2.5-eng7ebc",
+ "model": "model/aki-course.bsl",
+ "init": "model/aki-init.bsl",
+ "jobs": 4,
+ "pass": [],
+ "at": "2026-11-19T11:23:22.899Z",
+ "sets": {
+  "mimic-s": {
+   "wallMs": 8741,
+   "sumPatientMs": 20325,
+   "patients": 12,
+   "events": 27684,
+   "rejections": 0,
+   "futureViolations": 0,
+   "replayExit": 0,
+   "checkExit": 0,
+   "perPatientMs": {
+    "M20297618": 1066,
+    "M20457729": 333,
+    "M22413744": 807,
+    "M22942076": 1079,
+    "M24181354": 5126,
+    "M24294180": 947,
+    "M24698912": 1381,
+    "M24745425": 1251,
+    "M25085565": 1230,
+    "M27617929": 4163,
+    "M28506150": 2660,
+    "M29176490": 282
+   }
+  },
+  "train-s": {
+   "wallMs": 20582,
+   "sumPatientMs": 49156,
+   "patients": 8,
+   "events": 27791,
+   "rejections": 0,
+   "futureViolations": 0,
+   "replayExit": 0,
+   "checkExit": 0,
+   "perPatientMs": {
+    "P0016": 9751,
+    "P0022": 11602,
+    "P0091": 4017,
+    "P0141": 972,
+    "P0154": 16854,
+    "P0202": 1454,
+    "P0229": 919,
+    "P0246": 3587
+   }
+  },
+  "mimic-long": {
+   "wallMs": 5636,
+   "sumPatientMs": 5549,
+   "patients": 1,
+   "events": 4348,
+   "rejections": 0,
+   "futureViolations": 0,
+   "replayExit": 0,
+   "checkExit": 0,
+   "perPatientMs": {
+    "M23559586": 5549
+   }
+  }
+ },
+ "engine": {
+  "commit": "7ebc63a9",
+  "builtAt": "2026-11-16T20:52:03.780Z"
+ }
+}
