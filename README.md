@@ -12,6 +12,10 @@ Three interrelated clinical models are executed over the stream of records in th
 - **B: sepsis** by the Sepsis-3 criteria — whether sepsis has occurred and the time of its onset;
 - **C: sepsis-associated AKI (SA-AKI)** by ADQI 2023 — reads only the outputs of A and B, selects the AKI episode linked to the onset of sepsis and assigns it to a category: "early" (up to 48 h) or "late" (over 48 h and up to 7 days).
 
+![Flows of input records and conclusions between the three models.](docs/figures/model-inputs.png)
+
+*Arrows show the transfer of data. Primary measurements go directly to models A and B. Model B additionally reads the episodes of model A. Model C reads only the outputs of models A and B.*
+
 Every record has two timestamps: when the observation was made and when it reached the system. The main difficulty is not the calculation over a complete history but behavior over time: what follows from the data known now; what answer the system gave at a given moment in the past; and what exactly changed, and why, when a late record arrived.
 
 ## Six requirements
@@ -39,6 +43,10 @@ Taken separately, none of these requirements is new. The difficulty is that they
 | R6 | A rule of model C reads the events written by models A and B like any others. | The same dependencies and recomputation; model boundaries do not exist for the engine. | — |
 
 In all six rows the same general mechanisms are at work: expression dependencies, event versions, `Cause`, three-valued logic. The engine has no mechanisms that are specifically temporal, medical or tied to this task. The BSL models hold the whole path from a prepared record to the conclusions in 466 lines of rules (145 `SetValue` rules); the adapter, the replayer and the log readers contain no inference rules.
+
+![The interface of a boldsea node: lists and a case card on the left, the BSL editor and the event graph monitor on the right.](docs/figures/admin-panel.png)
+
+*The interface of the boldsea engine with the models and MIMIC-IV Demo data loaded and the administration panel open: lists and a sepsis case card on the left, the BSL editor and the event graph monitor on the right.*
 
 ## Results
 
