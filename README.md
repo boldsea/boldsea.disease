@@ -61,4 +61,4 @@ No review by a clinician; no `RuleSource` has been accepted by an expert; the da
 
 - **MIMIC-IV demo** is not included. Download the MIMIC-IV Clinical Database Demo 2.2 from [PhysioNet](https://physionet.org/content/mimic-iv-demo/2.2/) into `data/` (see [adapter/README.md](adapter/README.md)). The only MIMIC-derived files in the repository are the short benchmark streams `bench/data/mimic-s.jsonl` and `bench/data/mimic-long.jsonl`, built from the demo by `adapter/mimic_demo.py`; the demo is distributed under the Open Data Commons Open Database License (ODbL) v1.0, and these files are subject to it.
 - **The boldsea engine** (`boldsea.loc`) is a separate repository and is not included; running the models requires it.
-- **Licence.** No licence has been chosen for this repository yet.
+- **Licence.** The code and the documents are under the [MIT License](LICENSE). The MIMIC-derived files `bench/data/mimic-*.jsonl` stay under ODbL v1.0 (see above); the boldsea engine is not covered.
